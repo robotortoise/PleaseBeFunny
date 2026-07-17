@@ -1,0 +1,134 @@
+
+; Clara’s POV
+I think about it often—almost always. I am Clara the Great, definitely, but I am also…
+…
+Well, that doesn’t matter.
+As I stare at my reflection, I find myself critical.
+@char Clara.DistortedMirror time:1
+My eyes have bags underneath them, my smile is dim. Still, I am what I have to be—a clown, a performer.
+Assistant: We have fifteen, Clara.
+I practice my smile. It doesn’t show like this, when I’m alone, but on-stage I’ve been told it’s vibrant. The fans can feel how happy I am.
+Heh.
+That’s why I do this. The fans. Don’t get me wrong—they’re not fans of me, just fans of the art. They’d enjoy any sort of clown, tomfoolery, or silliness, but they at least enjoy my act.
+Assistant: Ten, Clara.
+I adjust my nose. It’s a bit loose. I imagine what people will say if they see it: “She was pretty good, but she seemed so unkempt!” or “Did her nose fall off?”
+I don’t have to be perfect. I just have to be good enough.
+And the standard of “good enough” is mountainous. I’m a clown, dammit!
+Assistant: You’re on in five. You ready?
+I have to be. I’ll give them a show, all right.
+@sfx AudienceLoop loop:false volume:.3
+I walk to the edge of the stage.
+Announcer: And here she is! The great, the goofy…
+Announcer: <wave>Clara the cloooooooooooown!</wave>
+Assistant: Go!
+@back id:Stage
+I stumble onto the stage. It’s part of my act. I’m a clumsy clown!
+Clara: Heya, kids! Are you ready for the wackiest, goofiest adventure you’ll ever see?
+Audience: Yaaaay!
+@hide Stage
+The show goes as expected. The audience seems like they like it, but who’s to know for certain?
+; Zoom into a corner of the stage
+A fan makes her way to the stage after the performance.
+; Clara but shrunk and with a shadow tint applied.
+@char ClaraFanChild.Shadow
+Clara: You’re not supposed to be here.
+The fan stares at me with a frown.
+ClaraFanChild: Your makeup is coming off.
+Clara: My…
+My hand runs across my cheek. I look at my finger—it’s stained white.
+She’s right. At least it lasted through the performance.
+ClaraFanChild: It didn’t. I saw the cracks from my spot waaaaay in the back. It’s so unprofessional.
+Clara: …Are you here for an autograph?
+Fan: Why would I want that?
+Clara: Because I’m Clara the great. You paid for admission.
+ClaraFanChild: No.<br>I just wanted to make my voice heard.
+@hide ClaraFanChild time:1
+The fan leaves, but I still feel her thoughts echoing.
+Assistant: Let’s go, Clara. You have to prepare for the next show.
+@hideAll
+; reset zoom bg
+@char Clara.ExtraDistortedMirror time:1
+I look in the mirror again. My reflection seems worse.
+Clara: I have to be a good clown. My makeup is… W-well, if it comes off, I can always fix it later.
+; set “size” to a certain font
+I’m funny, too. I know I am. Otherwise, I wouldn’t be a clown! People have to like <size>me</size> my work.
+They… have to.
+Assistant: Fifteen minutes, Clara.
+I have to make this show good—good enough. Better than the one before it. I’m a clown. I have to be better.
+Assistant: Another fan wants to see you before the show, Clara.
+Clara: Oh. Um, sure.
+@hide Clara
+I step away from the mirror. This fan looks just like the first.
+Maybe I just have trouble telling kids apart.
+@char ClaraFanChild.Shadow
+ClaraFanChild: Hi! I’m worried about the performance.
+Clara: ...
+ClaraFanChild: Well, your previous show had some problems and I made a list of them.
+She hands me said list. It’s long—longer than some coupon printouts I’ve gotten. The writing is tiny, too. I stare at some of the suggestions.
+“There was a long pause after the joke about cars.”
+“Your hair looks weird and unnerving.”
+“The show made me uncomfortable. Just, like, the whole thing.”
+I stare at the girl.
+Aren’t you supposed to be a fan?
+ClaraFanChild: I am! That’s why I’m concerned. It has to be the best it can be
+Well, maybe I can just do things my way. Maybe everything doesn’t have to be perfect.
+ClaraFanChild: It doesn’t have to be perfect. It has to be good enough.
+ClaraFanChild: Better than the other clowns, you know? A sort of clown baseline.
+Clara: What sort of clown talks like this?
+I freeze. The way she says this sends chills down my spine.
+What was your name, again?
+ClaraFanChild: …
+; Shake ClaraFanChild.
+She laughs.
+@char ClaraFanChild.Normal
+ClaraFanChild: Clara.
+Heh.<br>Funny, that’s my....
+@hidePrinter
+@wait 1
+Maybe I’m just going crazy. Or I’m tired. There has to be something—anything—that can explain this.
+Did I have some sort of long-lost child? Was she an illusion, a figment of my imagination?
+ClaraFanChild: I’m neither of those.
+Stop doing that! I’m not <shake>talking to you!</shake>
+ClaraFanChild: You’re not talking to anyone.
+I feel my heart drop into my throat. She’s right—I’ve been barely speaking. There’s only one way she could look like me, sound like me, and know what I’m thinking.
+It’s obvious. It’s always been obvious.
+Clara: Why are you here? The show’s about to start.
+The “fan” grins—it’s as fake as mine is.
+ClaraFanChild: Who do you think your audience is?
+; Entry of the gladiators BGM starts. It’s pitched down, distorted. The camera zooms into the background seats where clones of Clara appear, one-by-one. They are low-quality prefabs.
+Clara: There were so many people here before! I could have sworn...!
+ClaraFanChild: There always are. But why do you think I was so disappointed in you?
+Clara: Because my performance was awful! You gave me that list, didn’t you? I had so much to improve, so much room to grow!
+Clara: I was so much worse than the others.<br>[wait .6]Always was.
+ClaraFanChild: Do I care about that?
+Clara: Why are you asking me?
+ClaraFanChild: ...I’m asking myself.
+ClaraFanChild: I just want to see something made for <i>me.</i> I don’t care about the others.
+@hide ClaraFanChild
+@StopBGM
+And with that, she leaves me to myself.
+As I stare out at the filled seats, I wonder if I ever knew how to perform in the first place.
+Assistant: Hey, Clara?
+@char Assistant.Shadow
+@wait .4
+@char Assistant.Normal
+She is as the fan was.
+Assistant: I know you’ll do great out there. We—no, <i>I’ve</i> been waiting for you.
+And suddenly, I remember what this is. Why I did this in the first place.
+I like this. I like to perform, to make bad jokes, to do sloppy sets and make people throw tomatoes at me. I like to fuck up and grow and learn and <i>enjoy</i> doing what I love!
+Because above it all, above my desire to be good enough, I like being a clown. And no one—not even myself—can take that from me.
+; Play Entry of the Gladiators regular speed. Looped.
+@BGM EntryOfTheGladiators
+; large text
+Clara: <rainb>Are you guys down to clown?!</rainb>
+; sfx of audience
+Audience: Yeah!!!
+If I was to rank the show by my past metrics, it was awful.
+There were mistimed gags, unfunny puns, and one couple even got up to leave.
+Before, that would hurt.
+It doesn’t anymore.
+Because now, I’m not doing this for anyone else.
+I’m doing this for <i>me.</i>
+; cut the music.
+@HideAll
+
