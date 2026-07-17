@@ -43,6 +43,12 @@
             "group": ""
         },
         {
+            "guid": "3ad245a7940a3c04d88fad60311df018",
+            "prefix": "SFX",
+            "path": "Audience",
+            "group": ""
+        },
+        {
             "guid": "e466d9326b30a4b49a3dad428b4d9968",
             "prefix": "Spawn",
             "path": "Blur",

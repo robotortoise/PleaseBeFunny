@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: ProjectStats
   m_EditorClassIdentifier: Elringus.Naninovel.Runtime::Naninovel.ProjectStats
   TotalScriptsCount: 2
-  TotalCommandCount: 125
-  TotalWordsCount: 1042
+  TotalCommandCount: 153
+  TotalWordsCount: 997
