@@ -434,9 +434,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   text: {fileID: 2347954492099014096}
-  length: 10
-  slackOpacity: 1
-  slackDuration: 0.5
+  length: 0
+  slackOpacity: 0
+  slackDuration: 0
   supportCustomOpacity: 0
 --- !u!114 &1257750282346669168
 MonoBehaviour:

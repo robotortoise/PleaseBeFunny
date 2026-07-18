@@ -1,167 +1,169 @@
-; Entire story is from Clara’s POV
-“Clara the Great”.
-They asked me what I wanted to be called at this circus and hat’s what I chose.
-It wasn’t particularly clever and it wasn’t alliterative.
-People seem to like my act. Sometimes, they’ll stop me after the show. They say me how my act was the funniest thing they’ve ever seen.
-I’m sure that makes them feel good.
+
+; Entire story is from Clara's POV
+"The Great Claragiacchi".
+That's what I chose to be called at this circus. It wasn't the best choice.
+Not clever, nor alliterative, but it was mine.
+People seem to like my performance.
+Occasionally, people will stop me after the show. They say my act was the funniest thing they've ever seen.<br>I'm sure that makes them feel nice.
 @char Clara.DistortedMirror time:1
-My reflection stares back at me in the funhouse mirror I put in my green room. I thought it would be funnier than a normal one.
-Some part of me thought it would make me feel more like a clown, but it’s hard to do my makeup like this.
-My eyes have bags underneath. My smile is dim.
-Still, I at least look like myself.
+It's my reflection, staring back in that funhouse mirror I put in my green room. I thought that would be funny.
+A part of me thought this would make me feel more like a clown, but it's just so hard to do my makeup in it.
+My eyes have bags underneath, my smile dim. At least I look like Clara.
 Assistant: Fifteen minutes.
-I’m practicing smiling.
-People tell me I look vibrant. They say how ecstatic I am to perform, how happy I look.
-There aren’t many clowns left, so I suppose they take what they can get.
+I practice smiling.
+On stage, people say I look vibrant. I "look ecstatic to be there". There aren't many clowns left, so I suppose people take what they can get.
 Assistant: Ten, Clara.
-I adjust my nose. It always feels so loose.
-A part of me wonders what would happen if people saw.
+I adjust my nose. It always feels so loose. Part of me wonders if people can see that.
 AudienceMember: What was up with her face?
 AudienceMember: ...Did her nose just fall off?[< as:"Other Audience Member"] 
-I know I don’t have to look perfect, but I should look like a clown.
-Assistant: You’re on in five, Clara. You ready?
-I’m not—it doesn’t matter.
+I know I don't have to look perfect, but I should, at least, look like a clown.
+Assistant: You're on in five, Clara. You ready?
+I'm not.<br>Doesn't matter.
 @sfx Audience loop:false volume:.3
 Announcer: And here she is!
 Announcer: The great, the grandiose…
-Announcer: <wave>Clara the cloooooooooooown!</wave>
+Announcer: <align="center"><size=60><wave>Claragiacchiiiiiiii!</wave></size></align>
 @sfx Audience loop:false volume:1
 ; Show stage background. 
-@back id:Stage
-I stumble onto the stage and pretend that it’s part of the act.
-Clara: Heya, kids! Are you ready for the wackiest adventure you’ll ever see?
-Clara: Hellllloooo, Julian, California!<br>Are you down to clown?
+@back id:Stage pos:50,100 scale:1
+I stumble onto the stage, pretending it's part of the act.
+Clara: Heya, kids! Are you ready for the wackiest adventure you'll ever see?
+Clara: I'm all the way in Julian, California!<br>Are you guys down to clown?
 Audience: <shake>Yes!</shake>
 @hide Stage
-The show goes okay.
-Besides my sloppy entrance, the show goes as well as I prepared for. I’m relieved.
-; Zoom into a corner of the stage. Tint the stage brightness down a notch.
-A few minutes afterwards, I spot a fan on the stage. Heh—there’s always one.
-; Clara but shrunk and with a shadow tint applied.
+The show... goes all right.
+Besides my sloppy entrance, everything goes as well as I prepared for. I'm relieved.
+; Zoom into a corner of the stage BG. Tint the stage brightness down a notch.
+A few minutes pass.
+I spot a fan on the stage. Heh—there's always one.
+; The "fan" is Clara but her prefab is shrunken and with a shadow tint applied.
 @char ClaraFanChild.Shadow
-Clara: How’d you make it past security, kiddo?
+Clara: How'd you make it past security, kiddo?
 ; ClaraFanChild frown sprite.
-ClaraFanChild: Your makeup is coming off.
+ClaraFanChild: Your makeup is flaking off.
 Clara: ...I asked you a question.
-ClaraFanChild: I think I saw your nose slip, too. Really unprofessional.
-ClaraFanChild: Aren’t you supposed to be good at this?
-I touch my cheek, and my finger is stained white.
-Shit. She’s right.
-I wonder if it even lasted through the performance.
-ClaraFanChild: It didn’t. I could see your real face.
-The truth stings more than any hate ever could.
+ClaraFanChild: I think I saw your nose slip, too. Suuuuper unprofessional.
+; ClaraFanChild smug sprite
+ClaraFanChild: I thought you were supposed to be good at this.
+I touch my cheek, my finger stained white.
+<i>Shit.</i><br>She's right.
+Did it even last through the show?
+ClaraFanChild: It didn't. Your real face showed.
+The truth stings far more than any hate ever could.
 Clara: …Why are you here? An autograph?
 ClaraFanChild: Of you?
-She scream laughs.
-Clara: But... I’m Clara the great. You paid for admission.
-ClaraFanChild: I didn’t.
-ClaraFanChild:I just wanted to make my voice heard.
+ClaraFanChild: <wave>Hahahahahahahahahahahahaha!</wave>
+Clara: B-but... I'm The Great Claragiacchi.<br>Didn't you pay to be here?
+ClaraFanChild: Nah.<br>Just wanted to make my voice heard.
 @hide ClaraFanChild time:1
-I still hear her words long after she’s gone.
+I still hear her words long after she's gone.
 @hideAll
 ; reset zoom bg
-; Clara’s makeup is fading away. Change sprite.
+; Clara's makeup is fading away. Change sprite.
 @char Clara.ExtraDistortedMirror time:1
-It’s time for another performance. I’ve switched makeup brands, and I’ve applied twice as much.<br>Cracks can’t show.
-I practiced my entrance twenty times and the remainder of the show forty.
-Clara: I can’t fix my makeup during the performance. That’s why I have to prepare.
-I know I’m funny. I have to be. Why else would I be a clown?
+The clock strikes; it's time for another performance.
+I've switched makeup brands and applied twice as much. No cracks will show.
+I practiced my entrance routine five times and the rest of the show twenty.
+Clara: I can't fix my makeup <i>during</i> the performance. That's why I have to prepare first.
+I know I'm funny—I have to be.
+Why else would I be a clown?
 People must like <size=20>me</size> my performances.
 Assistant: Fifteen minutes, Clara.
-I have to make this show good—good enough, maybe even better than the one before it.
+I have to make this show good—good enough. Maybe even better than the one before it.
 Assistant: Another fan is here to see you.
-Clara: Oh.<br>Sure.
-; Show stage background. Zoom into a corner of it like before. Tint the stage brightness down a notch, it’s preparing for the big show!!
+Clara: Oh.<br> Uh, sure.
+; Show stage background. Zoom into a corner of it like before. Tint the stage brightness down a notch, it's preparing for the big show!!
 @hide Clara
 All of these kids look the same to me.
 @char ClaraFanChild.Shadow
-ClaraFanChild: Hi! I’m worried about the performance.
+ClaraFanChild: Hi! I'm worried about the performance.
 What?
 ClaraFanChild: Well, your previous performance had some big problems, so I made a list.
-She wasn’t kidding—this is a hell of a list.
-I have to squint to read some of the suggestions.
-“There was a long pause after the joke about cars.”
-“Your hair looks weird and unnerving.”
-“The show made me uncomfortable. Just, like, the whole damn thing.”
+The kid hands me a long sheet of paper. She wasn't kidding—this is a hell of a list. I have to squint to read some of the text.
+"There was a long pause after the joke about cars."
+"Your hair looks weird and unnerving."
+"The show made me uncomfortable. Just, like, the whole damn thing."
 I stare at the girl.
-Clara: You said you’re a fan, right...?
-ClaraFanChild: Absolutely! That’s why I’m concerned.
-ClaraFanChild: I don’t think it’s good enough.
-Well, now I feel defensive. It was... all right.
-ClaraFanChild: It really wasn’t. I don’t know if it was tolerable.
+Clara: You said you're a fan, right...?
+ClaraFanChild: Absolutely! That's why I'm concerned. I don't think it's good enough.
+Well, now I feel defensive.
+Clara: It was... okay.
+ClaraFanChild: It really wasn't. I don't know if it was tolerable.
 Clara: ...
-ClaraFanChild: You were better than the other clowns before. There was almost a sort of... clown baseline.
-What sort of kid talks like this?
-ClaraFanChild: I think you know the answer to that.
-A chill runs down my spine.
-Clara: What’s your name?
+ClaraFanChild: You were better than the other clowns. There's a sort of... clown baseline and I think you met that.
+What kind of kid talks like this?
+ClaraFanChild: Come on, Clara. You know the answer to that.
+A chill runs down my spine. I ask a question I know I'll regret.
+What's your name?
 ClaraFanChild: …
 ; Shake ClaraFanChild.
-She laughs.
+ClaraFanChild: Hehe...
+; Show ClaraFanChild without the tint.
 @char ClaraFanChild.Normal
 ClaraFanChild: Clara.
-Huh.<br>That’s <i>my...</i>
+T-that's <i>my...</i>
 @hidePrinter
 @wait 1
-Maybe I’m just tired. Or I’m really losing it.
-There must be something—anything—that can explain why she’s <i>me.</i>
-ClaraFanChild: You know why.
-<size=55>I’m not talking to you!</size>
-ClaraFanChild: You’re not talking to anyone.
+Maybe I'm tired. Or hallucinating.
+There must be something—anything—that can explain why she's <i>me.</i>
+ClaraFanChild: You know why I am.
+<size=55>I'm not talking to you!</size>
+ClaraFanChild: You weren't talking. You haven't said anything out loud.
 My heart stops.
-She’s right—I’ve said a lick aloud.
-There’s only one way she could look like me, sound like me, and also know what I’m thinking.
-It’s obvious. It’s always been obvious.
-Clara: Why are you here? The show’s about to start.
-Clara: There’s an audience expecting me.
-The “fan” grins—it’s as fake as mine. There’s no joy in it anymore.
+She looks like me, sounds like me, and knows exactly what I'm thinking.
+It's obvious. It's always been.
+Clara: Why are you here? The show's about to start.
+There's... an audience expecting me.
+The "fan" grins, and it's as fake as mine. Of course it is.
 ClaraFanChild: Clara, who do you think your audience is?
-; Entry of the gladiators BGM starts. It’s pitched down, distorted. The camera zooms into the background seats where clones of Clara appear, one-by-one. They are low-quality prefabs.
-Clara: There were so many people here before! <i>Real people</i> that aren’t me!
+; Entry of the gladiators BGM starts. It's pitched down, distorted.
+; The camera zooms into the background seats where clones of Clara appear, one-by-one. They are low-quality prefabs.
+Clara: There were so many people here before! <i>Real people,</i> not me!
 ClaraFanChild: <i>They</i> never stopped caring, Clara.
-Clara: I care! I care too much! You gave me that long list of complaints!
-ClaraFanChild: Your makeup is fading.
-; cut bgm. Show mirror again. Clara’s makeup is completely gone.
+Clara: You think I don't care?
+Clara: I care too much! You gave me that long list of complaints!
+ClaraFanChild: Your makeup is gone.
+; cut bgm.;
+Hide BG, reset zoom.
+; Show mirror again. Clara's makeup is completely gone.
 I run to the mirror.
 Clara: <size=60><shake>N-no!</shake></size>
-; hide Clara mirror.
+; hide Clara mirror
 ; go back on-stage. Show fan.
-ClaraFanChild: ...
-Clara: I barely looked like a clown.
+Clara: I don't even resemble a clown.
 ClaraFanChild: Why should I care?
-Clara: Because I’m supposed to be a clown.
+Clara: Because I'm supposed to be.
 ClaraFanChild: ...Why?
 @hide ClaraFanChild
+; stop the BGM again
 @StopBGM
 She leaves.
-Do I even know what a clown does?<br>Unicycles are involved, right...?
 Assistant: Hey, Clara?
 @char Assistant.Shadow
 My assistant.
 @wait .4
 @char Assistant.Normal
-Oh. She’s also me.
-Assistant: I know you’ll do great out there. We...
-Assistant: No, <i>I’ve</i> been waiting for you.
-
-Suddenly, I remember.
-What this is, why I did this at all.
-I... like performing. I like making people laugh. I like honking my stupid ill-fitting nose and messing up my routine so badly that people heckle me!
-And above it all?<br>I like being a clown.
-And no one—not even myself—can take that from me.
+Of course, she's also...
+Assistant: I know you'll do great out there. We...
+Assistant: No, <i>I've</i> been waiting for you.
+And suddenly, I can remember—what this is, why I do this.
+I... like performing. I like making people laugh. I like honking my stupid ill-fitting nose and messing up so badly that people heckle me!
+And above it all?<br>I like what I do.
+I like being a clown.
+And no one—not even myself—can take that away from me.
 ; Play Entry of the Gladiators regular speed. Looped.
 @BGM EntryOfTheGladiators
 ; large text
-Clara: <rainb>Are you ready to clown?</rainb>
+Clara: <rainb>Are you down to clown?</rainb>
 ; sfx of audience
 Audience: Yeah!
 @hideAll
-The funny thing wasn’t my performance.
-It was that people still liked it.
-They laughed just as much as any other performance I’d given, but this time, I didn’t feel miserable. I... enjoyed myself. I had fun. My makeup smeared and my real face showed—they just thought it was part of it.
-It was nice to hear their laughter, but I’m not doing it for them anymore.
+The funny thing wasn't my performance.<br>It was that people still liked it.
+They laughed just as much as any other performance I'd given. But this time, I didn't feel miserable.
+I... enjoyed myself. I had <i>fun.</i> My makeup was gone, my real face showing—they all knew. They didn't care.
+It was great to hear the audience laugh, but I wasn't doing it for them anymore.
 ; Show the Claras in the audience.
-I’m doing this for <i>me.</i>
+I'm doing this for <i>me.</i>
 @wait .6
 ; cut the music.
 @HideAll

@@ -1,6 +1,7 @@
 {
   "dependencies": {
     "com.elringus.naninovel": "https://github.com/naninovel/upm.git#1.22",
+    "com.unity.2d.sprite": "1.0.0",
     "com.unity.inputsystem": "1.19.0",
     "com.unity.render-pipelines.universal": "17.3.0",
     "com.unity.sdk.linux-x86_64": "1.1.0",

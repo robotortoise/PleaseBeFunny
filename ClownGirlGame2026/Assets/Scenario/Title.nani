@@ -3,10 +3,8 @@
 ; Title script path can be changed in the scripts configuration.
 
 ; For example, let's set 'Title' background.
-@back Title
+@back id:Stage pos:50,20 scale:1
 
-; Note that since we don't have a real background resource yet,
-; Naninovel renders it as a placeholder with abstract visuals.
 
 ; Show the title menu.
 @showUI TitleUI

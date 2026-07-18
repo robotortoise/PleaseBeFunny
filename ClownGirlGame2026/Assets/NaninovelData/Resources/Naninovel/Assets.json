@@ -1,6 +1,12 @@
 {
     "Assets": [
         {
+            "guid": "de88bd090b87362429b8912c5585329e",
+            "prefix": "Backgrounds",
+            "path": "Stage",
+            "group": "Backgrounds/71352010-b49c-4e6d-af8b-1221bbe932d8"
+        },
+        {
             "guid": "355d896d8ba45d04588b039b297971b9",
             "prefix": "BGM",
             "path": "EntryOfTheGladiators_intro",
@@ -34,6 +40,12 @@
             "guid": "450443a04d0418a4eba4db54651efad5",
             "prefix": "Scripts",
             "path": "GameScript",
+            "group": ""
+        },
+        {
+            "guid": "0d95edc03aa75b04f83c9e4836e484f2",
+            "prefix": "Scripts",
+            "path": "TestScript",
             "group": ""
         },
         {
@@ -235,7 +247,7 @@
             "group": ""
         },
         {
-            "guid": "4b121aa1be1b7e04480b452c595ff17a",
+            "guid": "c8bac28e7cdd8aa49abb4c24183bec25",
             "prefix": "UI",
             "path": "TitleUI",
             "group": ""
