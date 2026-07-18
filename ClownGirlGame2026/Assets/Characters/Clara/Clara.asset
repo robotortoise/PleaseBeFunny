@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Elringus.Naninovel.Editor::Naninovel.CharacterRecord
   actorId: Clara
   metadata:
-    Implementation: Naninovel.PlaceholderCharacter, Elringus.Naninovel.Runtime, Version=0.0.0.0,
+    Implementation: Naninovel.UniversalCharacter, Elringus.Naninovel.Runtime, Version=0.0.0.0,
       Culture=neutral, PublicKeyToken=null
     Loader:
       PathPrefix: Characters
@@ -23,10 +23,10 @@ MonoBehaviour:
         Culture=neutral, PublicKeyToken=null
       - Naninovel.ProjectResourceProvider, Elringus.Naninovel.Runtime, Version=0.0.0.0,
         Culture=neutral, PublicKeyToken=null
-    guid: 856c7e11-64e1-446c-a0d2-b650f4d11e07
+    guid: 57157ada-aa62-47dd-92eb-30a56ae934e3
     customData:
-      rid: 1660519131161035006
-    Pivot: {x: 0.5, y: 0}
+      rid: 1660519172915331082
+    Pivot: {x: 0.5, y: 0.8}
     PixelsPerUnit: 100
     FilterMode: 2
     EnableDepthPass: 1
@@ -40,9 +40,9 @@ MonoBehaviour:
       y: 0
       width: 1
       height: 1
-    BakedLookDirection: 1
+    BakedLookDirection: 0
     HasName: 1
-    DisplayName: 
+    DisplayName: Clara
     UseCharacterColor: 0
     NameColor: {r: 1, g: 1, b: 1, a: 1}
     MessageColor: {r: 1, g: 1, b: 1, a: 1}
@@ -62,7 +62,7 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 1660519131161035006
+    - rid: 1660519172915331082
       type: {class: PlaceholderCharacterMetadata, ns: Naninovel, asm: Elringus.Naninovel.Runtime}
       data:
         PlaceholderAppearances:

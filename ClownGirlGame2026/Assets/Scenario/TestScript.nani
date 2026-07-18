@@ -1,3 +1,11 @@
 @back id:Stage pos:50,100 scale:1
-@bgm EntryOfTheGladiators_loop intro:EntryOfTheGladiators_intro
-Clara: aaa
+@char Clara.Default
+@char Clara.Eyes_LookLeft
+Clara: Look left
+@char Clara.Eyes_LookRight
+Clara: Looking right!
+@hidePrinter
+Clara: Clown mode...
+@shake Clara
+@char Clara.Facepaint_OFF,Mouth_FullSmile,Eyes_Closed
+Clara: Off!
