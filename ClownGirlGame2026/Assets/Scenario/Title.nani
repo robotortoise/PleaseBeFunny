@@ -3,7 +3,7 @@
 ; Title script path can be changed in the scripts configuration.
 
 ; For example, let's set 'Title' background.
-@back id:Stage pos:50,20 scale:1
+@back id:TitleBG
 
 
 ; Show the title menu.

@@ -146,8 +146,8 @@ MonoBehaviour:
       CustomMatchRatio: 0
       Poses: []
       ScenePathRoot: Assets/Scenes
-    - Implementation: Naninovel.SpriteBackground, Elringus.Naninovel.Runtime, Version=0.0.0.0,
-        Culture=neutral, PublicKeyToken=null
+    - Implementation: Naninovel.UniversalBackground, Elringus.Naninovel.Runtime,
+        Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
       Loader:
         PathPrefix: Backgrounds
         ProviderTypes:
@@ -155,9 +155,9 @@ MonoBehaviour:
           Culture=neutral, PublicKeyToken=null
         - Naninovel.ProjectResourceProvider, Elringus.Naninovel.Runtime, Version=0.0.0.0,
           Culture=neutral, PublicKeyToken=null
-      guid: 6d1e92eb-daf5-4b46-8f60-05bdf9a57cc2
+      guid: 11d04537-5391-4d76-8f78-4681c1ded427
       customData:
-        rid: 1660519155986333754
+        rid: 1660519158148759556
       Pivot: {x: 0.5, y: 0.5}
       PixelsPerUnit: 100
       FilterMode: 2
@@ -402,7 +402,7 @@ MonoBehaviour:
           textSize: 1
           textColor: {r: 0.6, g: 0.6, b: 0.6, a: 0.1}
           textSpeed: {x: -0.05, y: 0.025}
-    - rid: 1660519155986333754
+    - rid: 1660519158148759556
       type: {class: PlaceholderBackgroundMetadata, ns: Naninovel, asm: Elringus.Naninovel.Runtime}
       data:
         PlaceholderAppearances:

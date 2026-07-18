@@ -29,7 +29,7 @@ MonoBehaviour:
   AutoResolvePath: 1
   HotReloadScripts: 1
   WatchScripts: 1
-  ShowScriptNavigator: 0
+  ShowScriptNavigator: 1
   EnableStoryEditor: 1
   ShowSelectedScript: 1
   EnableCommunityModding: 0
