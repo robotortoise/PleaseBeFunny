@@ -13,16 +13,16 @@ I look at my reflection, staring back in that funhouse mirror I put in my green 
 I thought it would be funny, maybe make me feel like more of a clown.
 Turns out it's just difficult to do my makeup in.
 @camera offset:0,-1,35 zoom:0.4 time:.7
-@char ClaraMirror.Eyes_LookCenter
+@char ClaraMirror.Eyes_LookLeft
 My eyes have bags underneath, my smile dim.<br>At least I look like myself.
 Assistant: Fifteen minutes.
-@char ClaraMirror.Mouth_SlightSmile
+@char ClaraMirror.Mouth_SlightSmile,Eyes_LookRight
 I practice smiling.
 On stage, people say I look vibrant.<br>I "look ecstatic to be there".
-@char ClaraMirror.Mouth_Frown
+@char ClaraMirror.Mouth_Frown,Eyes_LookCenter
 There aren't many clowns left, so I suppose they take what they can get.
 Assistant: Ten, Clara.
-I add more makeup to my nose. It always feels like it'll show.
+I apply more makeup to my nose. It always feels like it'll show.
 @hide ClaraMirror
 I wonder what people would say if it did.
 @hidePrinter
@@ -38,7 +38,7 @@ AudienceMember: ...Did her nose smear?[< as:"Other Audience Member"]
     @char ClaraMirror.Mouth_Frown,Eyes_LookCenter scale:1.6 pos:50,-35 tint:#C2FFC8
 I know I don't have to look perfect, but I should, at least, look like a clown.
 Assistant: You're on in five, Clara.<br>You ready?
-@hidePrinter
+@char ClaraMirror.Eyes_LookRight
 I'm not.<br>Doesn't matter.
 @hideAll
 @wait .3
@@ -55,8 +55,11 @@ Announcer: <align="center"><size=60><wave>Claragiacchiiiiiiii!</wave></size></al
 I stumble onto the stage, pretending it's part of the act.
 @char Clara look:Left
 Clara: Hello, Julian California!
+@wait .6
 @char Clara look:Right
 Clara: Are you guys ready to...
+@hidePrinter
+@wait .3
 I hang on the last word. They always like that.
 @async
     @char Clara.Eyes_Closed,Mouth_FullSmile
@@ -106,6 +109,7 @@ Fan: Just wanted to make my voice heard.
 @hidePrinter
 @wait .4
 @hide Fan time:1
+@wait 1.5
 @hide Stage,Clara
 @wait 1
 @remove Fan
@@ -117,9 +121,11 @@ Even after she leaves, her words refuse to.
 @camera offset:0,-2,30 zoom:0.2 time:1
 The clock strikes seven; it's almost time for another show.
 I stare in the mirror.
+@char ClaraMirror.Eyes_LookLeft
 I've switched makeup brands and applied twice as much.<br>No cracks can show.
 Clara: I can't fix my makeup <i>during</i> the performance.<br>That's why I have to prepare beforehand.
 I know I'm funny—I have to be.
+@char ClaraMirror.Eyes_Closed,Mouth_SlightSmile
 Why else would I be a clown?
 People must like <size=25>me</size> my performances.
 @hidePrinter
@@ -128,7 +134,7 @@ People must like <size=25>me</size> my performances.
 Assistant: Fifteen minutes, Clara.
 @char ClaraMirror.Mouth_SlightSmile
 I have to make this show good—good enough.<br>Maybe even better than the one before it.
-Assistant: Oh, and another fan is on the stage. She won't leave until she sees you.
+Assistant: Oh, and another fan is on the stage.<br>Says she won't leave until she sees you.
 @char ClaraMirror.Eyes_LookCenter
 Clara: Oh.<br>Okay.
 @hide ClaraMirror,DPrinter time:1
@@ -150,7 +156,7 @@ Fan: Well, your previous performance had some big problems, so I made a list.
 The kid hands me a long sheet of paper.
 @wait .3
 @char Fan pos:40
-She wasn't kidding—this is a hell of a list. I have to squint to read some of the text.
+She wasn't kidding—this is a hell of a list.<br>I have to squint to read some of the text.
 @char Clara.Eyes_LookLeft
 "There was a long pause after the joke about cars."
 @char Clara.Eyes_LookRight
@@ -172,7 +178,7 @@ Fan: You were better than the other clowns.<br>There's a sort of... clown baseli
 Why is she speaking like that? What kind of kid talks like this?
 @bgm EntryOfTheGladiators_loop intro:EntryOfTheGladiators_intro pitch:.9
 Fan: Come <i>on,</i> Clara.
-Fan: <size=60>You know the answer to that.</i>
+Fan: You know the answer to that.
 A chill runs down my spine.
 I ask the question I'm not sure I want to know.
 @char Clara.Eyes_LookLeft
@@ -245,9 +251,9 @@ Clara: My... audience...?
     @shake Fan3
 Clara: Hehe... [< author:Fan1,Fan2,Fan3 as:"Claras"]
 @shake Fan2
-Clara: We're ready for "The Great Claragiacchi".<br><br><wave>Hehehehe...</wave> [< author:Fan1,Fan2,Fan3 as:"Claras"]
+Clara: We're ready for "The Great Claragiacchi".<br><br><wave>Hehehehe...</wave> [< author:Fan1,Fan2,Fan3 as:"Fans"]
 @shake Fan3
-Clara: Come on!<br><size=60>Be funny now!</size> [< author:Fan1,Fan2,Fan3 as:"Claras"]
+Clara: Come on!<br><size=60>Be funny now!</size> [< author:Fan1,Fan2,Fan3 as:"Fans"]
 @shake Fan4
 Clara: Yeah!<br>Do it!!!
 @wait .6
@@ -283,11 +289,11 @@ FanHighlight: You should look in the mirror.
 @wait .6
 @char Clara pos:30
 @wait 1
-@hideAll
-@remove Fan2,Fan3,Fan4
+@hide Clara,FanHighlight,Fan2,Fan3,Fan4,Stage,DPrinter time:1
 @stopBgm EntryOfTheGladiators_loop
 ; cut bgm.;
 @wait 1
+@remove Fan2,Fan3,Fan4
 ; Hide BG, reset zoom.
 ; Show mirror again. Clara's makeup is completely gone.
 @camera offset:0,-6,35 zoom:0.4 time:0
@@ -321,7 +327,7 @@ Assistant: Five minutes 'til.
 I get ready.
 @camera offset:0,-2,30 zoom:0 time:0
 @back id:Stage pos:70,150 scale:1.4 tint:#FFE393
-@char Clara.Eyes_LookRight pos:30,10 scale:1
+@char Clara.Eyes_LookRight,Facepaint_OFF pos:30,10 scale:1
 @char Assistant pos:70,-13 tint:#000000
 My assistant is on-stage.
 @hidePrinter
@@ -376,7 +382,7 @@ Clara: Are you guys ready to...
 I hang on the last word.<br>They...
 @char Clara.Eyes_LookCenter
 No, <i>I</i> always really like this part.
-@char Clara.,Mouth_FullSmile look:right
+@char Clara.,Mouth_FullSmile,Facepaint_OFF look:right
 Clara: <size=60><rainb>...clown?</rainb></size>
 ; sfx of audience
 @sfx Audience loop:false volume:1 pitch:1.1
@@ -386,8 +392,10 @@ Clara: ...Heh.
 ; @hide Stage,Clara,DPrinter time:1
 The funny part wasn't my performance.<br>It was that people still liked it.
 They laughed just as much as with any other show I'd done.<br>Only difference was that this time, I wasn't miserable.
+@char Clara.Eyes_LookRight
 I... enjoyed performing. I had <i>fun.</i><br>My makeup was gone, my real face showing in full.
-It was great to hear the audience laugh,<br>but I wasn't doing it for them anymore.
+@char Clara.Mouth_SlightSmile
+It was great to hear the audience laugh, but...<br>I wasn't doing it for them anymore.
 @resetText
 @hidePrinter
 ; Show the Claras in the audience.
