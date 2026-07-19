@@ -50,7 +50,7 @@ MonoBehaviour:
     HighlightCharacterCount: 1
     SpeakingPose: Speaking
     NotSpeakingPose: NotSpeaking
-    PlaceOnTop: 1
+    PlaceOnTop: 0
     HighlightDuration: 0.35
     HighlightEasing: 1
     MessageSound: 

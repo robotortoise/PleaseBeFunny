@@ -46,11 +46,11 @@ MonoBehaviour:
     UseCharacterColor: 0
     NameColor: {r: 1, g: 1, b: 1, a: 1}
     MessageColor: {r: 1, g: 1, b: 1, a: 1}
-    HighlightWhenSpeaking: 1
+    HighlightWhenSpeaking: 0
     HighlightCharacterCount: 1
     SpeakingPose: Speaking
     NotSpeakingPose: NotSpeaking
-    PlaceOnTop: 1
+    PlaceOnTop: 0
     HighlightDuration: 0.35
     HighlightEasing: 1
     MessageSound: 

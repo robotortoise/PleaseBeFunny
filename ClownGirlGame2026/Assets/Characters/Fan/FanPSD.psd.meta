@@ -523,11 +523,11 @@ ScriptedImporter:
     flatten: 0
     isImported: 1
     isVisible: 1
-  - name: Mouth
+  - name: MouthASS
     spriteName: 
     isGroup: 1
     parentIndex: -1
-    spriteID: 5b6f80fe351c2d04c8fbd5e56843c1ca
+    spriteID: 70e3a1ca357c4ce4b9b677bb09bd861f
     layerID: 14
     mosaicPosition: {x: 0, y: 0}
     flatten: 0
@@ -583,11 +583,11 @@ ScriptedImporter:
     flatten: 0
     isImported: 1
     isVisible: 1
-  - name: Body
+  - name: BodyASS
     spriteName: 
     isGroup: 1
     parentIndex: -1
-    spriteID: 8176dde9eb727a948b245917a28895e3
+    spriteID: dedd9c742ca81744ea217339b0f19f9b
     layerID: 17
     mosaicPosition: {x: 0, y: 0}
     flatten: 0

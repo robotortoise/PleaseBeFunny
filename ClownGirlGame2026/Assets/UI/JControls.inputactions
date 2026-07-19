@@ -237,7 +237,7 @@
                 {
                     "name": "",
                     "id": "6681c666-cbe4-41d5-a0bd-f809c35c8a10",
-                    "path": "<Keyboard>/space",
+                    "path": "<Keyboard>/h",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -776,7 +776,7 @@
                 {
                     "name": "",
                     "id": "d6a33532-89a0-4bc9-8f64-c8a6c2642922",
-                    "path": "<Keyboard>/enter",
+                    "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

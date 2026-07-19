@@ -92,12 +92,6 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 4e66faa75c4b6e242b65961a4ac95db0
-    m_Address: Naninovel/Characters/Fan
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Scripts/GameScript
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4fa6d62f894ae6e4698bfa8af59e7942
     m_Address: Naninovel/ChoiceHandlers/ButtonArea
     m_ReadOnly: 0

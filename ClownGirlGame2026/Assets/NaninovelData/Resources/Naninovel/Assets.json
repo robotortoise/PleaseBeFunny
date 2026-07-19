@@ -25,6 +25,12 @@
             "group": ""
         },
         {
+            "guid": "4a83051161f2f594b8050a4ce7bea00e",
+            "prefix": "Characters",
+            "path": "Assistant",
+            "group": "Characters/de84f2bf-7ae4-4fb2-87c7-4c34310fec9f"
+        },
+        {
             "guid": "2dc0f0441e05887478451d1a2ef34bac",
             "prefix": "Characters",
             "path": "Clara",
@@ -37,10 +43,40 @@
             "group": "Characters/9dfd4288-fe9f-4d3b-a327-7272fdfea55d"
         },
         {
-            "guid": "4e66faa75c4b6e242b65961a4ac95db0",
+            "guid": "57c73c9ddc752114dac6456b516527d0",
+            "prefix": "Characters",
+            "path": "ClownCrowd",
+            "group": "Characters/4b954f8c-ad37-467f-a5e5-aa0870bc42aa"
+        },
+        {
+            "guid": "8a3fcccab5e8b5545abb303c965bf58b",
             "prefix": "Characters",
             "path": "Fan",
             "group": "Characters/8d9920ae-df01-4b19-b643-33ca45e0e0db"
+        },
+        {
+            "guid": "e765cf530a7146e44928eac4f93ee345",
+            "prefix": "Characters",
+            "path": "Fan2",
+            "group": "Characters/16f45678-2934-48c5-a0fa-78a9506d806e"
+        },
+        {
+            "guid": "61d0cfb60e617cd4298e10b046214d9e",
+            "prefix": "Characters",
+            "path": "Fan3",
+            "group": "Characters/0d682225-5e71-4920-8c2d-bde47f0d03f8"
+        },
+        {
+            "guid": "1e657e3a0fbb0b84ba44b87c2b2afefb",
+            "prefix": "Characters",
+            "path": "Fan4",
+            "group": "Characters/94985a38-5a0e-434e-a973-5781f9474d76"
+        },
+        {
+            "guid": "8a3fcccab5e8b5545abb303c965bf58b",
+            "prefix": "Characters",
+            "path": "FanHighlight",
+            "group": "Characters/46572ab5-cb4b-4284-9392-50a3ff4bd625"
         },
         {
             "guid": "4fa6d62f894ae6e4698bfa8af59e7942",

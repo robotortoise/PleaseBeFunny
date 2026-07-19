@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Elringus.Naninovel.Runtime::Naninovel.InputConfiguration
   SpawnEventSystem: 1
   EventSystem: {fileID: 3355363139878554165, guid: 77ba3ce6e11368b4a80aa5d239d8299c, type: 3}
-  InputActions: {fileID: -944628639613478452, guid: dfbfee2972a3f5349bba63b2cd132d99, type: 3}
+  InputActions: {fileID: -944628639613478452, guid: 1a33b8c37b895ee499afc624cba55ea2, type: 3}
   ActionMaps:
   - Naninovel
   DetectInputMode: 1

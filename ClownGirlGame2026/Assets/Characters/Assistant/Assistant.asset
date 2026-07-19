@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Elringus.Naninovel.Editor::Naninovel.CharacterRecord
   actorId: Assistant
   metadata:
-    Implementation: Naninovel.PlaceholderCharacter, Elringus.Naninovel.Runtime, Version=0.0.0.0,
+    Implementation: Naninovel.UniversalCharacter, Elringus.Naninovel.Runtime, Version=0.0.0.0,
       Culture=neutral, PublicKeyToken=null
     Loader:
       PathPrefix: Characters
@@ -46,10 +46,10 @@ MonoBehaviour:
     UseCharacterColor: 0
     NameColor: {r: 1, g: 1, b: 1, a: 1}
     MessageColor: {r: 1, g: 1, b: 1, a: 1}
-    HighlightWhenSpeaking: 0
+    HighlightWhenSpeaking: 1
     HighlightCharacterCount: 0
-    SpeakingPose: 
-    NotSpeakingPose: 
+    SpeakingPose: Speaking
+    NotSpeakingPose: NotSpeaking
     PlaceOnTop: 1
     HighlightDuration: 0.35
     HighlightEasing: 1

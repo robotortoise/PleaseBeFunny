@@ -26,7 +26,7 @@ I add more makeup to my nose. It always feels like it'll show.
 I wonder what people would say if it did.
 @hidePrinter
 @wait .3
-@back id:Stage pos:50,100 scale:1 tint:#676767
+@back id:Stage pos:55,100 scale:1 tint:#676767
 AudienceMember: What was up with her face?
 AudienceMember: ...Did her nose smear?[< as:"Other Audience Member"]
 @hidePrinter
@@ -46,29 +46,32 @@ Announcer: And here she is!
 Announcer: The great, the grandiose…
 Announcer: <align="center"><size=60><wave>Claragiacchiiiiiiii!</wave></size></align>
 @sfx Audience loop:false volume:1
+@bgm EntryOfTheGladiators_loop intro:EntryOfTheGladiators_intro
 ; Show stage background. Set tint to slightly yellow to indicate stage lights (FFE393)
-@back Appearance.Saturate id:Stage pos:50,80 scale:.8 tint:#FFE393
+@back id:Stage pos:50,80 scale:.8 tint:#FFE393
 ; Tint Clara to FFE393 here
-@char Clara.Mouth_FullSmile scale:1.0 pos:30,-10 look:Right tint:#FFE393
+@char Clara.Mouth_FullSmile scale:1.0 pos:50,-10 look:Right tint:#FFE393
 I stumble onto the stage, pretending it's part of the act.
-Clara: Hello, Julian, California!
+@char Clara look:Left
+Clara: Hello, Julian California!
+@char Clara look:Right
 Clara: Are you guys ready to...
 I hang on the last word. They always like that.
 @async
     @char Clara.Eyes_Closed,Mouth_FullSmile
     @shake Clara
-Clara: ...Clown?
+Clara: ...clown?
+@sfx Audience volume:1
 Audience: <align="center"><size=90><shake>Yes!</shake></size></align>
+@wait 1
 @hide Stage,Clara
 @stopSfx Audience
+@stopBgm EntryOfTheGladiators_loop fade:2
 After that, the show...[wait .3] goes okay.
 Besides my sloppy entrance, everything went as well as I prepared for.<br>I'm relieved.
 @back id:Stage pos:70,150 scale:1.4 tint:#FFFFFF
 ; Zoom into a corner of the stage BG. Tint the stage brightness down a notch.
-@async
-    @char Fan pos:30,-40 visible:false
-    @blur Fan time:0
-@char Fan pos:60,-20 scale:.8 visible:true
+@char Fan pos:50,40 scale:.8 tint:#000000
 Afterwards, I spot a fan on the stage.<br>Heh—there's always one.
 ; The "fan" is Clara but her prefab is shrunken and with a shadow tint applied.
 @char Clara.Mouth_FullSmile,Facepaint_75 scale:1.0 pos:30,-10 look:Right tint:#FFFFFF
@@ -79,7 +82,7 @@ Fan: Your makeup is flaking off.
 Clara: ...Uh, what?
 Fan: I think I saw your nose makeup smear, too. Suuuuper unprofessional.
 ; Fan smug sprite
-@char Fan pos:50 easing:Spring time:.6
+@char Fan pos:50 easing:Spring time:.4
 Fan: I thought you were supposed to be good at this.
 @char Clara pos:23 time:1
 @char Clara.Mouth_Frown time:.4
@@ -95,16 +98,16 @@ Clara: …Why are you here? An autograph?
 Fan: Of you?
 @shake Fan count:30 deltaPower:.3 wait:false
 Fan: <wave>Hahahahahahahahahahahahaha!</wave>
-@char Clara.Mouth_Frown,Eyes_Small
+@char Clara.Mouth_Frown,Eyes_Small pos:24
 Clara: B-but... I'm The Great Claragiacchi.<br>Didn't you pay to watch me?
 Fan: Nah.
 Fan: Just wanted to make my voice heard.
 @hidePrinter
 @wait .4
 @hide Fan time:1
-@blur Fan power:0
 @hide Stage,Clara
 @wait 1
+@remove Fan
 Even after she leaves, her words refuse to.
 @wait 1
 ; reset zoom bg
@@ -114,34 +117,38 @@ Even after she leaves, her words refuse to.
 The clock strikes seven; it's almost time for another show.
 I stare in the mirror.
 I've switched makeup brands and applied twice as much.<br>No cracks can show.
-Clara: I can't fix my makeup <i>during</i> the performance.<br>That's why I have to prepare first.
+Clara: I can't fix my makeup <i>during</i> the performance.<br>That's why I have to prepare beforehand.
 I know I'm funny—I have to be.
 Why else would I be a clown?
 People must like <size=25>me</size> my performances.
+@hidePrinter
+@char ClaraMirror.Eyes_LookRight
+@wait .6
 Assistant: Fifteen minutes, Clara.
+@char ClaraMirror.Mouth_SlightSmile
 I have to make this show good—good enough.<br>Maybe even better than the one before it.
 Assistant: Oh, and another fan is on the stage. She won't leave until she sees you.
+@char ClaraMirror.Eyes_LookCenter
 Clara: Oh.<br>Okay.
 @hide ClaraMirror,DPrinter time:1
 @wait 1
 @async
+    @char Fan pos:45,40 scale:.8 tint:#000000 look:Right
     @back id:Stage pos:20,150 scale:1.4 tint:#FFE393
-    @char Fan pos:70,-20 scale:.8 visible:true
-    @char Clara.Mouth_FullSmile,Eyes_Closed,Facepaint_50 scale:1.0 pos:30,-10 look:Right tint:#FFFFFF
-
+    @char Clara.Mouth_FullSmile,Eyes_Closed,Facepaint_50 scale:1.0 pos:70,-10 look:Left tint:#FFFFFF
 ; Zoom into a corner of the stage BG. Tint the stage brightness down a notch.
 ; Show stage background. Zoom into a corner of it like before. Tint the stage brightness down a notch, it's preparing for the big show!!
 @wait .3
 All of these kids look the same to me.
-@char Fan.Shadow
 @shake Fan
 Fan: Hi!<br>I'm worried about the performance.
 @char Clara.Eyes_LookLeft
 What?
 Fan: Well, your previous performance had some big problems, so I made a list.
-@char Fan pos:50
+@char Fan pos:55
 The kid hands me a long sheet of paper.
-@char Fan pos:70
+@wait .3
+@char Fan pos:40
 She wasn't kidding—this is a hell of a list. I have to squint to read some of the text.
 @char Clara.Eyes_LookLeft
 "There was a long pause after the joke about cars."
@@ -161,86 +168,211 @@ Fan: It really wasn't. I don't even know if it was tolerable.
 Clara: ...
 Fan: You were better than the other clowns.<br>There's a sort of... clown baseline, and I think you met that.
 Why is she speaking like that? What kind of kid talks like this?
+@bgm EntryOfTheGladiators_loop intro:EntryOfTheGladiators_intro pitch:.9
 Fan: Come <i>on,</i> Clara.
 Fan: <size=60>You know the answer to that.</i>
-A chill runs down my spine.<br>I ask a question that I know I'll regret.
+A chill runs down my spine.
+I ask the question I'm not sure I want to know.
+@char Clara.Eyes_LookLeft
 What's your name?
 Fan: …
 ; Shake Fan.
+@shake Fan
 Fan: <size=60><shake>Hehe...</shake></size>
 ; Show Fan without the tint. No makeup. It's her true desire/wants/self/etc. It's a metaphor turned literal!
-@char Fan.Facepaint_OFF,Eyes_LookCenter,Mouth_CreepyGrin
+@char Fan tint:#FFFFFF time:1
 Fan: <shake>My name is <b>Clara.</b><shake>
-@char Clara pos:24 easing:EaseOutBack
+@char Clara pos:80 easing:EaseOutBack
 @wait .3
 Clara: T-that's <i>my...</i>
 Maybe I'm tired.[wait .3]<br>Or hallucinating.
 There must be something—anything—that can explain why she's <i>me.</i>
 @show Clara,Fan,DPrinter,Stage time:.3
+@char Fan pos:55
 Fan: You know why I am.
-<size=55>Shut up!</size>
-Fan: I'm not speaking, and neither were you.
+@char Clara.Eyes_Closed,Mouth_Frown
+@shake Clara count:1
+Clara: Stop it!
+Fan: Stop what? <i>You</i> haven't said anything until now.
+@char Clara.Eyes_Small
 My heart stops.
-She looks like me, sounds like me.<br>I haven't been speaking out loud for some time now.
-I know who she is.
-Of course I do.
-Clara: Why are you here? The show's about to start.
-There's... an audience expecting me.
-@char Fan.Mouth_FullSmile,Eyes_Closed
-The "fan" grins, and it's as fake as mine. Of course it is.
+She looks like me, sounds like me. She can read my mind.
+I know who she is. Of course I do.
+@char Clara.Eyes_LookLeft
+Clara: Why are you here, anyway? The show's about to start.
+Clara: There's... an audience expecting me.
+Her grin is as fake as mine.
+@wait .5
+@shake Fan
 Fan: Clara, who do you think your audience <i>is?</i>
-Clara: My... audience....?
-@hide Fan,Clara,Stage,DPrinter
+Clara: My... audience...?
+@async
+    @hide Clara,DPrinter,Fan
+    @remove Fan
 ; Entry of the gladiators BGM starts. It's pitched down, distorted.
+@bgm EntryOfTheGladiators_loop pitch:.8
+@camera offset:-30,0,34 zoom:0.6 time:2
+@wait 2
+
+; Clone 1
+@char Fan4.ClownClone pos:-18,26 scale:.4
+@sfx Audience pitch:1.2
+@wait 1
+@shake Fan4
+
+; Clone 2
+@char Fan2.ClownClone pos:-30,28 scale:.4
+@wait 1
+@shake Fan2
+
+; Clone 3
+@char Fan3.ClownClone pos:-40,25 scale:.4 look:Right
+@wait 1
+@shake Fan3
+@async
+    @shake Fan4
+    @shake Fan2
+    @shake Fan3
+Clara: Hehe... [< author:Fan1,Fan2,Fan3 as:"Claras"]
+Clara: We're ready for "The Great Claragiacchi".<br><br><wave>Hehehehe...</wave> [< author:Fan1,Fan2,Fan3 as:"Claras"]
+Clara: Come on! Be funny now! [< author:Fan1,Fan2,Fan3 as:"Claras"]
+Clara: Yeah!<br>Do it!!!
+@wait .6
+@async
+    @char Fan2 tint:#666666
+    @char Fan3 tint:#666666
+    @char Fan4 tint:#666666
 ; The camera zooms into the background seats where clones of Clara appear, one-by-one. They are low-quality prefabs.
-Clara: There were so many people here before! <i>Real people,</i> not me!
-Fan: <i>They</i> never stopped caring, Clara.
+@async
+    @char FanHighlight pos:-40,65 look:Right scale:.6
+    @char Clara.Eyes_LookLeft pos:-20,28,30 scale:.6
+    @wait .4
+Clara: There was an audience of people before.
+@char Clara.Eyes_LookRight
+Clara: <i>Real people,</i> not... just me.
+@char FanHighlight pos:-35
+FanHighlight: <i>They</i> never stopped caring, Clara.
+@shake Clara
+@char Clara.Eyes_LookCenter
 Clara: You think I don't care?
-Clara: I care too much! You gave me that long list of complaints!
-Fan: Your makeup is gone.
+@char Clara.Eyes_LookLeft
+Clara: I care too much!<br><i>You</i> gave me that long list of complaints!
+@shake FanHighlight
+FanHighlight: Almost showtime, Clara.
+FanHighlight: You should look in the mirror.
+@remove Fan2,Fan3,Fan4
+@char Clara.Eyes_LookRight
+@wait .6
+@char Clara look:Right
+@wait .6
+@char Clara pos:30
+@wait 1
+@hideAll
+@stopBgm EntryOfTheGladiators_loop
 ; cut bgm.;
-Hide BG, reset zoom.
+@wait 1
+; Hide BG, reset zoom.
 ; Show mirror again. Clara's makeup is completely gone.
-I run to the mirror.
+@camera offset:0,-6,35 zoom:0.4 time:0
+@char ClaraMirror.Mouth_Frown,Eyes_LookCenter,Facepaint_OFF scale:1.6 pos:50,-35 tint:#C2FFC8
+@camera offset:0,-2,36 zoom:0.4 time:1.5
 Clara: <size=60><shake>N-no!</shake></size>
 ; hide Clara mirror
 ; go back on-stage. Show fan.
+My makeup, it's...
+@char ClaraMirror.Eyes_LookRight
 Clara: I don't even resemble a clown.
-Fan: Why should I care?
-Clara: Because I'm supposed to be.
-Fan: ...Why?
-@hide Fan
-; stop the BGM again
-@StopBGM
-She leaves.
-Assistant: Hey, Clara?
-@char Fan.Shadow
+@camera offset:-1,-2,30
+@char FanHighlight pos:30,50,35 scale:1.3 look:Right
+FanHighlight: And why should I care?
+@char ClaraMirror.Eyes_Closed
+Clara: Because I'm supposed to be one.
+FanHighlight: ...Why?
+@hide FanHighlight,DPrinter
+@char ClaraMirror.Eyes_LookCenter,Mouth_Frown
+@wait 1
+Clara: I wish I knew.
+@hide ClaraMirror,DPrinter
+@wait 1
+Assistant: Five minutes 'till.
+@remove ClaraMirror
+I get ready.
+@camera offset:0,-2,30 zoom:0 time:0
+@back id:Stage pos:70,150 scale:1.4 tint:#FFE393
+@char Clara.Eyes_LookRight pos:30,10 scale:1
+@char Assistant pos:70,-13 tint:#000000
 My assistant.
-@wait .4
-@char Fan.Normal
-Of course, she's also...
-Assistant: I know you'll do great out there. We...
-Assistant: No, <i>I've</i> been waiting for you.
-And suddenly, I can remember—what this is, why I do this.
-I... like performing. I like making people laugh. I like honking my drawn-on nose and messing up so badly that people heckle me!
+@hidePrinter
+@wait .6
+@char Assistant tint:#FFFFFF
+Of course, she's also just me.
+@char Assistant pose:Speaking
+Assistant: I know you'll do great out there.<br>We...
+Assistant: N-no, <i>I've</i> been waiting for you.
+@char Assistant pose:NotSpeaking
+@hidePrinter
+@wait 1
+@bokeh focus:Clara
+@camera offset:-5,0 zoom:.4
+And suddenly, I can remember—what this is.<br>Why I do this.
+I... like performing. I <i>like</i> making people laugh.
+@char Clara.Eyes_LookCenter,Mouth_SlightSmile
+I like honking my ridiculous drawn-on nose and messing up so badly that people heckle me!
+@char Clara.Eyes_LookCenter,Mouth_FullSmile
 And above it all?<br>I like what I do.
-I like being a clown.
-And no one—not even myself—can take that away from me.
-; Play Entry of the Gladiators regular speed. Looped.
-@BGM EntryOfTheGladiators
-; large text
-Clara: <rainb>Are you down to clown?</rainb>
-; sfx of audience
-Audience: Yeah!
+@char Clara.Eyes_LookRight
+I <b>like</b> being a clown.
+@char Clara.Eyes_LookLeft
+And no one—not even myself!—can take that away from me.
+@bokeh power:0
 @hideAll
-The funny thing wasn't my performance.<br>It was that people still liked it.
-They laughed just as much as any other performance I'd given. But this time, I didn't feel miserable.
-I... enjoyed myself. I had <i>fun.</i> My makeup was gone, my real face showing—they all knew. They didn't care.
-It was great to hear the audience laugh, but I wasn't doing it for them anymore.
+@wait .5
+@camera offset:0,-5,30 zoom:.5 time:0
+; Play Entry of the Gladiators regular speed. Looped.
+; Change bgm
+@wait 1
+@bgm EntryOfTheGladiators_loop pitch:1
+@wait 1
+@sfx Audience loop:false volume:.3
+@back id:Stage pos:50,80 scale:.8 tint:#FFE393
+Announcer: And here she is!
+Announcer: The great, the grandiose…
+@char Clara.Mouth_FullSmile,Eyes_LookLeft scale:1.0 pos:50,-10 look:Right tint:#FFE393
+@camera offset:0,-5,30 zoom:.2
+Announcer: <align="center"><size=60><wave>Claragiacchiiiiiiii!</wave></size></align>
+@shake Clara deltaPower:.3 count:2
+@sfx Audience loop:false volume:1
+; Show stage background. Set tint to slightly yellow to indicate stage lights (FFE393)
+; large text
+Clara: Hey, Baltimore!
+@char Clara look:Left
+Clara: Are you guys ready to...
+I hang on the last word.<br>They...
+@char Clara.Eyes_LookCenter
+No, <i>I</i> always really like this part.
+@char Clara.,Mouth_FullSmile look:right
+Clara: <size=60><rainb>...clown?</rainb></size>
+; sfx of audience
+@sfx Audience loop:false volume:1 pitch:1.1
+Audience: <align="center"><size=90><shake>Yes!</shake></size></align>
+@wait .6
+Clara: ...Heh.
+; @hide Stage,Clara,DPrinter time:1
+The funny part wasn't my performance.<br>It was that people still liked it.
+They laughed just as much as with any other show I'd done. Only difference was this time, I wasn't miserable.
+I... enjoyed performing. I had <i>fun.</i> My makeup was gone, my real face showing in full.
+It was great to hear the audience laugh,<br>but I wasn't doing it for them anymore.
+@resetText
+@hidePrinter
 ; Show the Claras in the audience.
-I'm doing this for <i>me.</i>
+@back id:Stage pos:50,80 scale:.8 tint:#FFE393
+@camera offset:3.5,5,30 zoom:.85 time:3
+@char Assistant.Default pos:60,70 scale:.1
+@wait 3
+<size=45>I was doing this for <i>me.</i></size>
 @wait .6
 ; cut the music.
 @HideAll
 @wait .6
 ; Go to title
+@goto Title
