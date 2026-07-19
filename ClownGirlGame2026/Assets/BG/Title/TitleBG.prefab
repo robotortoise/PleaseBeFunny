@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6298831469376654915}
   - component: {fileID: 5656607257511799841}
   m_Layer: 0
-  m_Name: PleaseBeFunny BG Asset
+  m_Name: BG Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -81,7 +81,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4232589096581364968, guid: 4300f0896ef529a4d9c880eb358e0a8b, type: 3}
+  m_Sprite: {fileID: -7159103112232856788, guid: 6cca8a0c143c46840b8711ed8b0c4ce0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

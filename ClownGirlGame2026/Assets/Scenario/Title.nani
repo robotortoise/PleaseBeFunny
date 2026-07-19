@@ -1,12 +1,35 @@
-; Played in the title menu.
-; Use to set up the menu's appearance—background, music, FX, etc.
-; Title script path can be changed in the scripts configuration.
-
-; For example, let's set 'Title' background.
+; Start the Title
 @back id:TitleBG
-
-
 ; Show the title menu.
 @showUI TitleUI
+@stop
 
-; Click "NEW GAME" to play the entry script.
+
+# OnNewGame
+@sfx Audience volume:.5
+@hideUI
+@hide TitleBG
+@hideUI TitleUI
+@wait 1.5
+@stopSfx
+@stop
+
+
+# OnLoad
+@sfx Audience volume:.5
+@hideUI
+@hide TitleBG
+@hideUI TitleUI
+@wait 1.5
+@stopSfx
+@stop
+
+
+# OnExit
+@sfx Audience volume:.5
+@hideUI
+@hide TitleBG
+@hideUI TitleUI
+@wait 1.5
+@stopSfx
+@stop

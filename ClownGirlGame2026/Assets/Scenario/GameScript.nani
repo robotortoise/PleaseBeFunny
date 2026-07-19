@@ -1,10 +1,11 @@
 
 ; Entire story is from Clara's POV
-"The Great Claragiacchi".
+@wait .6
+<align="center">"...The Great Claragiacchi".</align>
 That's what I wanted to be called at this circus.<br>It... wasn't the best choice.<br>Not clever, nor alliterative, but it was mine.
 People seem to like my performance.
 Occasionally, they'll stop me after the show. They say my act was the funniest thing they've ever seen.
-I'm sure that makes them feel nice.
+I'm... sure that makes them feel nice.
 ; Show camera slowy scrolling across Clara
 @char ClaraMirror.Mouth_Frown,Eyes_LookCenter scale:1.6 pos:50,-35 tint:#C2FFC8
 @camera offset:0,-2,30 zoom:0.2 time:1
@@ -160,10 +161,11 @@ She wasn't kidding—this is a hell of a list. I have to squint to read some of 
 I stare at the girl.
 @char Clara.Mouth_FullSmile
 Clara: You said you're a fan, right...?
+@shake Fan
 Fan: Absolutely! That's why I'm concerned.<br>I don't think it's good enough.
 @char Clara.Eyes_LookRight
 Clara: It was...[wait .3] okay...
-Fan: It really wasn't. I don't even know if it was tolerable.
+Fan: It really wasn't. I don't even believe it was tolerable.
 @char Clara.Eyes_LookCenter,Mouth_Frown
 Clara: ...
 Fan: You were better than the other clowns.<br>There's a sort of... clown baseline, and I think you met that.
@@ -193,40 +195,48 @@ Fan: You know why I am.
 @char Clara.Eyes_Closed,Mouth_Frown
 @shake Clara count:1
 Clara: Stop it!
-Fan: Stop what? <i>You</i> haven't said anything until now.
+@char Fan pos:65
+@wait .1
+@char Clara pos:83
+Fan: Stop what?<br><i>You</i> haven't said anything until now.
 @char Clara.Eyes_Small
-My heart stops.
+My heart ceases.
 She looks like me, sounds like me. She can read my mind.
 I know who she is. Of course I do.
 @char Clara.Eyes_LookLeft
-Clara: Why are you here, anyway? The show's about to start.
+Clara: ...The show's about to start.
+@char Clara.Eyes_Closed
 Clara: There's... an audience expecting me.
 Her grin is as fake as mine.
 @wait .5
 @shake Fan
 Fan: Clara, who do you think your audience <i>is?</i>
+@char Clara.Eyes_LookLeft
 Clara: My... audience...?
-@async
-    @hide Clara,DPrinter,Fan
-    @remove Fan
+@hide Clara,DPrinter,Fan time:1
+@wait 1
+@remove Fan
 ; Entry of the gladiators BGM starts. It's pitched down, distorted.
-@bgm EntryOfTheGladiators_loop pitch:.8
 @camera offset:-30,0,34 zoom:0.6 time:2
+@bgm EntryOfTheGladiators_loop pitch:.8
 @wait 2
 
 ; Clone 1
 @char Fan4.ClownClone pos:-18,26 scale:.4
 @sfx Audience pitch:1.2
+@bgm EntryOfTheGladiators_loop pitch:.7
 @wait 1
 @shake Fan4
 
 ; Clone 2
 @char Fan2.ClownClone pos:-30,28 scale:.4
+@bgm EntryOfTheGladiators_loop pitch:.6
 @wait 1
 @shake Fan2
 
 ; Clone 3
 @char Fan3.ClownClone pos:-40,25 scale:.4 look:Right
+@bgm EntryOfTheGladiators_loop pitch:.5
 @wait 1
 @shake Fan3
 @async
@@ -234,8 +244,11 @@ Clara: My... audience...?
     @shake Fan2
     @shake Fan3
 Clara: Hehe... [< author:Fan1,Fan2,Fan3 as:"Claras"]
+@shake Fan2
 Clara: We're ready for "The Great Claragiacchi".<br><br><wave>Hehehehe...</wave> [< author:Fan1,Fan2,Fan3 as:"Claras"]
-Clara: Come on! Be funny now! [< author:Fan1,Fan2,Fan3 as:"Claras"]
+@shake Fan3
+Clara: Come on!<br><size=60>Be funny now!</size> [< author:Fan1,Fan2,Fan3 as:"Claras"]
+@shake Fan4
 Clara: Yeah!<br>Do it!!!
 @wait .6
 @async
@@ -244,10 +257,14 @@ Clara: Yeah!<br>Do it!!!
     @char Fan4 tint:#666666
 ; The camera zooms into the background seats where clones of Clara appear, one-by-one. They are low-quality prefabs.
 @async
-    @char FanHighlight pos:-40,65 look:Right scale:.6
-    @char Clara.Eyes_LookLeft pos:-20,28,30 scale:.6
+    @char FanHighlight pos:-40,65 look:Right scale:.6 time:1
+    @char Clara.Eyes_LookLeft pos:-20,28,30 scale:.6 time:1
     @wait .4
-Clara: There was an audience of people before.
+@char Clara.Eyes_LookLeft
+@wait .4
+Clara: ...
+@char Clara.Eyes_LookRight
+Clara: ...There was an audience of people before.
 @char Clara.Eyes_LookRight
 Clara: <i>Real people,</i> not... just me.
 @char FanHighlight pos:-35
@@ -260,7 +277,6 @@ Clara: I care too much!<br><i>You</i> gave me that long list of complaints!
 @shake FanHighlight
 FanHighlight: Almost showtime, Clara.
 FanHighlight: You should look in the mirror.
-@remove Fan2,Fan3,Fan4
 @char Clara.Eyes_LookRight
 @wait .6
 @char Clara look:Right
@@ -268,6 +284,7 @@ FanHighlight: You should look in the mirror.
 @char Clara pos:30
 @wait 1
 @hideAll
+@remove Fan2,Fan3,Fan4
 @stopBgm EntryOfTheGladiators_loop
 ; cut bgm.;
 @wait 1
@@ -282,26 +299,31 @@ Clara: <size=60><shake>N-no!</shake></size>
 My makeup, it's...
 @char ClaraMirror.Eyes_LookRight
 Clara: I don't even resemble a clown.
+@bgm EntryOfTheGladiators_loop pitch:.6
 @camera offset:-1,-2,30
 @char FanHighlight pos:30,50,35 scale:1.3 look:Right
 FanHighlight: And why should I care?
 @char ClaraMirror.Eyes_Closed
 Clara: Because I'm supposed to be one.
+@camera offset:-6,-2,30 zoom:.5 time:.4
 FanHighlight: ...Why?
-@hide FanHighlight,DPrinter
 @char ClaraMirror.Eyes_LookCenter,Mouth_Frown
+@camera offset:-2,-1,30 zoom:.5 time:.4
 @wait 1
-Clara: I wish I knew.
-@hide ClaraMirror,DPrinter
+Clara: I...
+@char ClaraMirror.Eyes_LookLeft
+Clara: ...wish I knew.
+@hide ClaraMirror,DPrinter,FanHighlight time:1
 @wait 1
-Assistant: Five minutes 'till.
-@remove ClaraMirror
+@remove ClaraMirror,FanHighlight
+@wait 1
+Assistant: Five minutes 'til.
 I get ready.
 @camera offset:0,-2,30 zoom:0 time:0
 @back id:Stage pos:70,150 scale:1.4 tint:#FFE393
 @char Clara.Eyes_LookRight pos:30,10 scale:1
 @char Assistant pos:70,-13 tint:#000000
-My assistant.
+My assistant is on-stage.
 @hidePrinter
 @wait .6
 @char Assistant tint:#FFFFFF
@@ -313,7 +335,8 @@ Assistant: N-no, <i>I've</i> been waiting for you.
 @hidePrinter
 @wait 1
 @bokeh focus:Clara
-@camera offset:-5,0 zoom:.4
+@camera offset:-5,0 zoom:.4 time:.7
+@stopBgm fade:.6
 And suddenly, I can remember—what this is.<br>Why I do this.
 I... like performing. I <i>like</i> making people laugh.
 @char Clara.Eyes_LookCenter,Mouth_SlightSmile
@@ -324,14 +347,17 @@ And above it all?<br>I like what I do.
 I <b>like</b> being a clown.
 @char Clara.Eyes_LookLeft
 And no one—not even myself!—can take that away from me.
+@hidePrinter
+@wait .3
+@hide Clara,Stage,Assistant
 @bokeh power:0
-@hideAll
-@wait .5
+@wait 1
+@remove Assistant
 @camera offset:0,-5,30 zoom:.5 time:0
 ; Play Entry of the Gladiators regular speed. Looped.
 ; Change bgm
 @wait 1
-@bgm EntryOfTheGladiators_loop pitch:1
+@bgm EntryOfTheGladiators_loop pitch:1 fade:1
 @wait 1
 @sfx Audience loop:false volume:.3
 @back id:Stage pos:50,80 scale:.8 tint:#FFE393
@@ -359,8 +385,8 @@ Audience: <align="center"><size=90><shake>Yes!</shake></size></align>
 Clara: ...Heh.
 ; @hide Stage,Clara,DPrinter time:1
 The funny part wasn't my performance.<br>It was that people still liked it.
-They laughed just as much as with any other show I'd done. Only difference was this time, I wasn't miserable.
-I... enjoyed performing. I had <i>fun.</i> My makeup was gone, my real face showing in full.
+They laughed just as much as with any other show I'd done.<br>Only difference was that this time, I wasn't miserable.
+I... enjoyed performing. I had <i>fun.</i><br>My makeup was gone, my real face showing in full.
 It was great to hear the audience laugh,<br>but I wasn't doing it for them anymore.
 @resetText
 @hidePrinter
@@ -372,7 +398,8 @@ It was great to hear the audience laugh,<br>but I wasn't doing it for them anymo
 <size=45>I was doing this for <i>me.</i></size>
 @wait .6
 ; cut the music.
-@HideAll
-@wait .6
+@stopBgm EntryOfTheGladiators_loop fade:1
+@hide Clara,Assistant,Stage,DPrinter time:2
+@wait 3.5
 ; Go to title
-@goto Title
+@title
