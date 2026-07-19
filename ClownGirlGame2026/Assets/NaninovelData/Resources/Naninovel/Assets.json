@@ -31,6 +31,18 @@
             "group": "Characters/57157ada-aa62-47dd-92eb-30a56ae934e3"
         },
         {
+            "guid": "2dc0f0441e05887478451d1a2ef34bac",
+            "prefix": "Characters",
+            "path": "ClaraMirror",
+            "group": "Characters/9dfd4288-fe9f-4d3b-a327-7272fdfea55d"
+        },
+        {
+            "guid": "4e66faa75c4b6e242b65961a4ac95db0",
+            "prefix": "Characters",
+            "path": "Fan",
+            "group": "Characters/8d9920ae-df01-4b19-b643-33ca45e0e0db"
+        },
+        {
             "guid": "4fa6d62f894ae6e4698bfa8af59e7942",
             "prefix": "ChoiceHandlers",
             "path": "ButtonArea",

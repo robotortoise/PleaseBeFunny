@@ -1,11 +1,4 @@
 @back id:Stage pos:50,100 scale:1
-@char Clara.Default
-@char Clara.Eyes_LookLeft
-Clara: Look left
-@char Clara.Eyes_LookRight
-Clara: Looking right!
-@hidePrinter
-Clara: Clown mode...
-@shake Clara
-@char Clara.Facepaint_OFF,Mouth_FullSmile,Eyes_Closed
-Clara: Off!
+@char Fan.Default
+Fan: ass
+@shake Fan count:30 deltaPower:.3

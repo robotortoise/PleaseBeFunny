@@ -25,7 +25,7 @@ MonoBehaviour:
         Culture=neutral, PublicKeyToken=null
     guid: 57157ada-aa62-47dd-92eb-30a56ae934e3
     customData:
-      rid: 1660519172915331082
+      rid: 1660519172915331094
     Pivot: {x: 0.5, y: 0.8}
     PixelsPerUnit: 100
     FilterMode: 2
@@ -40,16 +40,16 @@ MonoBehaviour:
       y: 0
       width: 1
       height: 1
-    BakedLookDirection: 0
+    BakedLookDirection: 1
     HasName: 1
     DisplayName: Clara
     UseCharacterColor: 0
     NameColor: {r: 1, g: 1, b: 1, a: 1}
     MessageColor: {r: 1, g: 1, b: 1, a: 1}
-    HighlightWhenSpeaking: 0
-    HighlightCharacterCount: 0
-    SpeakingPose: 
-    NotSpeakingPose: 
+    HighlightWhenSpeaking: 1
+    HighlightCharacterCount: 1
+    SpeakingPose: Speaking
+    NotSpeakingPose: NotSpeaking
     PlaceOnTop: 1
     HighlightDuration: 0.35
     HighlightEasing: 1
@@ -62,7 +62,7 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
-    - rid: 1660519172915331082
+    - rid: 1660519172915331094
       type: {class: PlaceholderCharacterMetadata, ns: Naninovel, asm: Elringus.Naninovel.Runtime}
       data:
         PlaceholderAppearances:

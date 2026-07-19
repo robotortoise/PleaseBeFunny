@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0b06609f692ed33459ad1211d4ea212c
+guid: 2ffc286723903a44693d31b50d4cee5a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -9058547235958026345
-    second: TheaterBG_0
+      213: -5863261800653948004
+    second: MadeWithNaninovel_Logo_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -97,7 +97,7 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
-    buildTarget: WebGL
+    buildTarget: WindowsStoreApps
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: TheaterBG_0
+      name: MadeWithNaninovel_Logo_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 3000
-        height: 4000
+        width: 1297
+        height: 944
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 79f00ab7843994280800000000000000
-      internalID: -9058547235958026345
+      spriteID: c9b77ea057281aea0800000000000000
+      internalID: -5863261800653948004
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      TheaterBG_0: -9058547235958026345
+      MadeWithNaninovel_Logo_0: -5863261800653948004
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
