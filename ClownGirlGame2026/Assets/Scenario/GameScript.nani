@@ -21,14 +21,14 @@ On stage, people say I look vibrant.<br>I "look ecstatic to be there".
 @char ClaraMirror.Mouth_Frown
 There aren't many clowns left, so I suppose they take what they can get.
 Assistant: Ten, Clara.
-I adjust my nose. It always feels so loose.<br>Part of me wonders if people can see that.
+I add more makeup to my nose. It always feels like it'll show.
 @hide ClaraMirror
-I wonder what they would say.
+I wonder what people would say if it did.
 @hidePrinter
 @wait .3
 @back id:Stage pos:50,100 scale:1 tint:#676767
 AudienceMember: What was up with her face?
-AudienceMember: ...Did her nose just fall off?[< as:"Other Audience Member"]
+AudienceMember: ...Did her nose smear?[< as:"Other Audience Member"]
 @hidePrinter
 @hide Stage
 @wait .3
@@ -71,13 +71,13 @@ Besides my sloppy entrance, everything went as well as I prepared for.<br>I'm re
 @char Fan pos:60,-20 scale:.8 visible:true
 Afterwards, I spot a fan on the stage.<br>Heh—there's always one.
 ; The "fan" is Clara but her prefab is shrunken and with a shadow tint applied.
-@char Clara.Mouth_FullSmile scale:1.0 pos:30,-10 look:Right tint:#FFFFFF
+@char Clara.Mouth_FullSmile,Facepaint_75 scale:1.0 pos:30,-10 look:Right tint:#FFFFFF
 Clara: How'd you make it past security, kiddo?
 ; Fan frown sprite.
 Fan: Your makeup is flaking off.
 @char Clara.Eyes_Closed,Eyes_LookLeft
 Clara: ...Uh, what?
-Fan: I think I saw your nose slip, too. Suuuuper unprofessional.
+Fan: I think I saw your nose makeup smear, too. Suuuuper unprofessional.
 ; Fan smug sprite
 @char Fan pos:50 easing:Spring time:.6
 Fan: I thought you were supposed to be good at this.
@@ -95,75 +95,102 @@ Clara: …Why are you here? An autograph?
 Fan: Of you?
 @shake Fan count:30 deltaPower:.3 wait:false
 Fan: <wave>Hahahahahahahahahahahahaha!</wave>
+@char Clara.Mouth_Frown,Eyes_Small
 Clara: B-but... I'm The Great Claragiacchi.<br>Didn't you pay to watch me?
 Fan: Nah.
 Fan: Just wanted to make my voice heard.
 @hidePrinter
 @wait .4
 @hide Fan time:1
-@hide Stage
+@blur Fan power:0
+@hide Stage,Clara
 @wait 1
-Even after she leaves, her words haunts me.
+Even after she leaves, her words refuse to.
 @wait 1
 ; reset zoom bg
 ; Clara's makeup is fading away. Change sprite.
-@char ClaraMirror.Mouth_Frown,Eyes_LookCenter scale:1.6 pos:50,-35 tint:#FFFFFF
+@char ClaraMirror.Mouth_Frown,Eyes_LookCenter,Facepaint_50 scale:1.6 pos:50,-35 tint:#C2FFC8
 @camera offset:0,-2,30 zoom:0.2 time:1
-The clock strikes; it's time for another performance.
-I've switched makeup brands and applied twice as much. No cracks will show.
-I practiced my entrance routine five times and the rest of the show twenty.
-Clara: I can't fix my makeup <i>during</i> the performance. That's why I have to prepare first.
+The clock strikes seven; it's almost time for another show.
+I stare in the mirror.
+I've switched makeup brands and applied twice as much.<br>No cracks can show.
+Clara: I can't fix my makeup <i>during</i> the performance.<br>That's why I have to prepare first.
 I know I'm funny—I have to be.
 Why else would I be a clown?
-People must like <size=20>me</size> my performances.
+People must like <size=25>me</size> my performances.
 Assistant: Fifteen minutes, Clara.
-I have to make this show good—good enough. Maybe even better than the one before it.
-Assistant: Another fan is here to see you.
-Clara: Oh.<br> Uh, sure.
+I have to make this show good—good enough.<br>Maybe even better than the one before it.
+Assistant: Oh, and another fan is on the stage. She won't leave until she sees you.
+Clara: Oh.<br>Okay.
+@hide ClaraMirror,DPrinter time:1
+@wait 1
+@async
+    @back id:Stage pos:20,150 scale:1.4 tint:#FFE393
+    @char Fan pos:70,-20 scale:.8 visible:true
+    @char Clara.Mouth_FullSmile,Eyes_Closed,Facepaint_50 scale:1.0 pos:30,-10 look:Right tint:#FFFFFF
+
+; Zoom into a corner of the stage BG. Tint the stage brightness down a notch.
 ; Show stage background. Zoom into a corner of it like before. Tint the stage brightness down a notch, it's preparing for the big show!!
-@hide ClaraMirror
+@wait .3
 All of these kids look the same to me.
 @char Fan.Shadow
-Fan: Hi! I'm worried about the performance.
+@shake Fan
+Fan: Hi!<br>I'm worried about the performance.
+@char Clara.Eyes_LookLeft
 What?
 Fan: Well, your previous performance had some big problems, so I made a list.
-The kid hands me a long sheet of paper. She wasn't kidding—this is a hell of a list. I have to squint to read some of the text.
+@char Fan pos:50
+The kid hands me a long sheet of paper.
+@char Fan pos:70
+She wasn't kidding—this is a hell of a list. I have to squint to read some of the text.
+@char Clara.Eyes_LookLeft
 "There was a long pause after the joke about cars."
+@char Clara.Eyes_LookRight
 "Your hair looks weird and unnerving."
+@char Clara.Eyes_LookCenter,Mouth_Frown
 "The show made me uncomfortable. Just, like, the whole damn thing."
+@char Clara.Eyes_LookLeft
 I stare at the girl.
+@char Clara.Mouth_FullSmile
 Clara: You said you're a fan, right...?
-Fan: Absolutely! That's why I'm concerned. I don't think it's good enough.
-Well, now I feel defensive.
-Clara: It was... okay.
-Fan: It really wasn't. I don't know if it was tolerable.
+Fan: Absolutely! That's why I'm concerned.<br>I don't think it's good enough.
+@char Clara.Eyes_LookRight
+Clara: It was...[wait .3] okay...
+Fan: It really wasn't. I don't even know if it was tolerable.
+@char Clara.Eyes_LookCenter,Mouth_Frown
 Clara: ...
-Fan: You were better than the other clowns. There's a sort of... clown baseline and I think you met that.
-What kind of kid talks like this?
-Fan: Come on, Clara. You know the answer to that.
-A chill runs down my spine. I ask a question I know I'll regret.
+Fan: You were better than the other clowns.<br>There's a sort of... clown baseline, and I think you met that.
+Why is she speaking like that? What kind of kid talks like this?
+Fan: Come <i>on,</i> Clara.
+Fan: <size=60>You know the answer to that.</i>
+A chill runs down my spine.<br>I ask a question that I know I'll regret.
 What's your name?
 Fan: …
 ; Shake Fan.
-Fan: Hehe...
-; Show Fan without the tint.
-@char Fan.Normal
-Fan: Clara.
-T-that's <i>my...</i>
-@hidePrinter
-@wait 1
-Maybe I'm tired. Or hallucinating.
+Fan: <size=60><shake>Hehe...</shake></size>
+; Show Fan without the tint. No makeup. It's her true desire/wants/self/etc. It's a metaphor turned literal!
+@char Fan.Facepaint_OFF,Eyes_LookCenter,Mouth_CreepyGrin
+Fan: <shake>My name is <b>Clara.</b><shake>
+@char Clara pos:24 easing:EaseOutBack
+@wait .3
+Clara: T-that's <i>my...</i>
+Maybe I'm tired.[wait .3]<br>Or hallucinating.
 There must be something—anything—that can explain why she's <i>me.</i>
+@show Clara,Fan,DPrinter,Stage time:.3
 Fan: You know why I am.
-<size=55>I'm not talking to you!</size>
-Fan: You weren't talking. You haven't said anything out loud.
+<size=55>Shut up!</size>
+Fan: I'm not speaking, and neither were you.
 My heart stops.
-She looks like me, sounds like me, and knows exactly what I'm thinking.
-It's obvious. It's always been.
+She looks like me, sounds like me.<br>I haven't been speaking out loud for some time now.
+I know who she is.
+Of course I do.
 Clara: Why are you here? The show's about to start.
 There's... an audience expecting me.
+@char Fan.Mouth_FullSmile,Eyes_Closed
 The "fan" grins, and it's as fake as mine. Of course it is.
-Fan: Clara, who do you think your audience is?
+Fan: Clara, who do you think your audience <i>is?</i>
+Clara: My... audience....?
+@hide Fan,Clara,Stage,DPrinter
 ; Entry of the gladiators BGM starts. It's pitched down, distorted.
 ; The camera zooms into the background seats where clones of Clara appear, one-by-one. They are low-quality prefabs.
 Clara: There were so many people here before! <i>Real people,</i> not me!
@@ -195,7 +222,7 @@ Of course, she's also...
 Assistant: I know you'll do great out there. We...
 Assistant: No, <i>I've</i> been waiting for you.
 And suddenly, I can remember—what this is, why I do this.
-I... like performing. I like making people laugh. I like honking my stupid ill-fitting nose and messing up so badly that people heckle me!
+I... like performing. I like making people laugh. I like honking my drawn-on nose and messing up so badly that people heckle me!
 And above it all?<br>I like what I do.
 I like being a clown.
 And no one—not even myself—can take that away from me.
