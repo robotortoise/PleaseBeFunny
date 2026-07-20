@@ -45,6 +45,12 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1e657e3a0fbb0b84ba44b87c2b2afefb
+    m_Address: Naninovel/Characters/Fan4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts/GameScript
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1f6aa29000e839c409e6a9c0704adc96
     m_Address: Naninovel/ChoiceHandlers/ButtonList
     m_ReadOnly: 0
@@ -58,7 +64,8 @@ MonoBehaviour:
   - m_GUID: 2560720dd328aee47bd1ea3ca991660f
     m_Address: Naninovel/Backgrounds/TitleBG
     m_ReadOnly: 0
-    m_SerializedLabels: []
+    m_SerializedLabels:
+    - Scripts/Title
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2795040988e866646801c80024c50be1
     m_Address: Naninovel/Spawn/ShakePrinter
@@ -74,7 +81,8 @@ MonoBehaviour:
   - m_GUID: 355d896d8ba45d04588b039b297971b9
     m_Address: Naninovel/BGM/EntryOfTheGladiators_intro
     m_ReadOnly: 0
-    m_SerializedLabels: []
+    m_SerializedLabels:
+    - Scripts/GameScript
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3ad245a7940a3c04d88fad60311df018
     m_Address: Naninovel/SFX/Audience
@@ -92,6 +100,13 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a83051161f2f594b8050a4ce7bea00e
+    m_Address: Naninovel/Characters/Assistant
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts/GameScript
+    - Scripts/TestScript
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4fa6d62f894ae6e4698bfa8af59e7942
     m_Address: Naninovel/ChoiceHandlers/ButtonArea
     m_ReadOnly: 0
@@ -101,6 +116,17 @@ MonoBehaviour:
     m_Address: Naninovel/UI/LoadingUI
     m_ReadOnly: 0
     m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57c73c9ddc752114dac6456b516527d0
+    m_Address: Naninovel/Characters/ClownCrowd
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61d0cfb60e617cd4298e10b046214d9e
+    m_Address: Naninovel/Characters/Fan3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts/GameScript
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 65c37f59e9b266f468dd5381fdc03fc3
     m_Address: Naninovel/UI/SettingsUI
@@ -146,6 +172,12 @@ MonoBehaviour:
     m_Address: Naninovel/UI/ConfirmationUI
     m_ReadOnly: 0
     m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a3fcccab5e8b5545abb303c965bf58b
+    m_Address: Naninovel/Characters/Fan, Naninovel/Characters/FanHighlight
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts/GameScript
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8d53726b3d08433479398f02b4780e7f
     m_Address: Naninovel/UI/SaveLoadUI
@@ -195,7 +227,8 @@ MonoBehaviour:
   - m_GUID: bed96a8047b7d474ebc4b481c5bc4419
     m_Address: Naninovel/BGM/EntryOfTheGladiators_loop
     m_ReadOnly: 0
-    m_SerializedLabels: []
+    m_SerializedLabels:
+    - Scripts/GameScript
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c4bf810b9b6cc9f44a58fd670678ded4
     m_Address: Naninovel/Spawn/SunShafts
@@ -210,7 +243,8 @@ MonoBehaviour:
   - m_GUID: c8bac28e7cdd8aa49abb4c24183bec25
     m_Address: Naninovel/UI/TitleUI
     m_ReadOnly: 0
-    m_SerializedLabels: []
+    m_SerializedLabels:
+    - Scripts/Title
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: dd85ce99288c2f8488447fa511b1c0d6
     m_Address: Naninovel/UI/ToastUI
@@ -222,6 +256,7 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels:
     - Scripts/GameScript
+    - Scripts/TestScript
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e3b234b4273b7f64ab3f1d9fe425ed23
     m_Address: Naninovel/UI/SceneTransitionUI
@@ -232,6 +267,12 @@ MonoBehaviour:
     m_Address: Naninovel/Spawn/Blur
     m_ReadOnly: 0
     m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e765cf530a7146e44928eac4f93ee345
+    m_Address: Naninovel/Characters/Fan2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Scripts/GameScript
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ea76638b26a915946b62907dd1e776fd
     m_Address: Naninovel/Spawn/DepthOfField

@@ -15,7 +15,7 @@ MonoBehaviour:
   m_DefaultGroup: 57005499a09ec0b45b42366f6f7ed1a8
   m_currentHash:
     serializedVersion: 2
-    Hash: 502c0fa6a852608c9ee2a3092e09c2d8
+    Hash: 379c8deeac19f5d4d95e87756877c01f
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 0
   m_CatalogRequestsTimeout: 0
@@ -103,6 +103,8 @@ MonoBehaviour:
     m_LabelNames:
     - default
     - Scripts/GameScript
+    - Scripts/TestScript
+    - Scripts/Title
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 8f0ec424b5270f942a6051a4f840d8e5, type: 2}

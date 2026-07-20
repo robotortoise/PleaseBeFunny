@@ -150,7 +150,7 @@ All of these kids look the same to me.
 @shake Fan
 Fan: Hi!<br>I'm worried about the performance.
 @char Clara.Eyes_LookLeft
-What?
+She's... what?
 Fan: Well, your previous performance had some big problems, so I made a list.
 @char Fan pos:55
 The kid hands me a long sheet of paper.
@@ -166,23 +166,22 @@ She wasn't kidding—this is a hell of a list.<br>I have to squint to read some 
 @char Clara.Eyes_LookLeft
 I stare at the girl.
 @char Clara.Mouth_FullSmile
-Clara: You said you're a fan, right...?
+She said she's a fan, right...?
 @shake Fan
 Fan: Absolutely! That's why I'm concerned.<br>I don't think it's good enough.
 @char Clara.Eyes_LookRight
-Clara: It was...[wait .3] okay...
+It was... okay...
 Fan: It really wasn't. I don't even believe it was tolerable.
 @char Clara.Eyes_LookCenter,Mouth_Frown
 Clara: ...
 Fan: You were better than the other clowns.<br>There's a sort of... clown baseline, and I think you met that.
-Why is she speaking like that? What kind of kid talks like this?
+She's speaking so strangely. What kind of kid talks like that?
 @bgm EntryOfTheGladiators_loop intro:EntryOfTheGladiators_intro pitch:.9
 Fan: Come <i>on,</i> Clara.
 Fan: You know the answer to that.
 A chill runs down my spine.
-I ask the question I'm not sure I want to know.
 @char Clara.Eyes_LookLeft
-What's your name?
+What's her name, anyway...?
 Fan: …
 ; Shake Fan.
 @shake Fan
@@ -192,7 +191,7 @@ Fan: <size=60><shake>Hehe...</shake></size>
 Fan: <shake>My name is <b>Clara.</b><shake>
 @char Clara pos:80 easing:EaseOutBack
 @wait .3
-Clara: T-that's <i>my...</i>
+T-that's <i>my...</i>
 Maybe I'm tired.[wait .3]<br>Or hallucinating.
 There must be something—anything—that can explain why she's <i>me.</i>
 @show Clara,Fan,DPrinter,Stage time:.3
@@ -204,10 +203,10 @@ Clara: Stop it!
 @char Fan pos:65
 @wait .1
 @char Clara pos:83
-Fan: Stop what?<br><i>You</i> haven't said anything until now.
+Fan: Stop what?<br><i>You</i> haven't said anything aloud until now.
 @char Clara.Eyes_Small
 My heart ceases.
-She looks like me, sounds like me. She can read my mind.
+She looks like me, sounds like me. She knows what I'm thinking.
 I know who she is. Of course I do.
 @char Clara.Eyes_LookLeft
 Clara: ...The show's about to start.
@@ -249,13 +248,13 @@ Clara: My... audience...?
     @shake Fan4
     @shake Fan2
     @shake Fan3
-Clara: Hehe... [< author:Fan1,Fan2,Fan3 as:"Claras"]
+Clara: Hehe... [< author:Fan1,Fan2,Fan3 as:"Audience"]
 @shake Fan2
-Clara: We're ready for "The Great Claragiacchi".<br><br><wave>Hehehehe...</wave> [< author:Fan1,Fan2,Fan3 as:"Fans"]
+Clara: We're ready for "The Great Claragiacchi".<br><br><wave>Hehehehe...</wave> [< author:Fan1,Fan2,Fan3 as:"Audience"]
 @shake Fan3
-Clara: Come on!<br><size=60>Be funny now!</size> [< author:Fan1,Fan2,Fan3 as:"Fans"]
+Clara: Come on!<br><size=60>Be funny now!</size> [< author:Fan1,Fan2,Fan3 as:"Audience"]
 @shake Fan4
-Clara: Yeah!<br>Do it!!!
+Clara: Yeah!<br>Do it!!! [< author:Fan1,Fan2,Fan3 as:"Audience"]
 @wait .6
 @async
     @char Fan2 tint:#666666
@@ -323,7 +322,7 @@ Clara: ...wish I knew.
 @wait 1
 @remove ClaraMirror,FanHighlight
 @wait 1
-Assistant: Five minutes 'til.
+Assistant: Five minutes 'til showtime.
 I get ready.
 @camera offset:0,-2,30 zoom:0 time:0
 @back id:Stage pos:70,150 scale:1.4 tint:#FFE393
@@ -343,8 +342,9 @@ Assistant: N-no, <i>I've</i> been waiting for you.
 @bokeh focus:Clara
 @camera offset:-5,0 zoom:.4 time:.7
 @stopBgm fade:.6
+@wait .6
 And suddenly, I can remember—what this is.<br>Why I do this.
-I... like performing. I <i>like</i> making people laugh.
+I... liked performing. I <i>liked</i> making people laugh.
 @char Clara.Eyes_LookCenter,Mouth_SlightSmile
 I like honking my ridiculous drawn-on nose and messing up so badly that people heckle me!
 @char Clara.Eyes_LookCenter,Mouth_FullSmile
