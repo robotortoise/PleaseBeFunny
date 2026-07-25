@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6359944961904804956}
   - component: {fileID: 229985164180360522}
   m_Layer: 0
-  m_Name: Fan3PSD.psd
+  m_Name: Fan4Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -126,7 +126,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6230864516860044347}
   m_Layer: 0
-  m_Name: BaltimoreKilledMyWife
+  m_Name: Fan4PSD
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -160,7 +160,7 @@ GameObject:
   - component: {fileID: 8167093241586122290}
   - component: {fileID: 321053241073885847}
   m_Layer: 0
-  m_Name: Fan4Sex
+  m_Name: Fan4Prefab
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

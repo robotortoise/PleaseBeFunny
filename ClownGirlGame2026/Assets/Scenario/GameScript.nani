@@ -262,7 +262,7 @@ Clara: Yeah!<br>Do it!!! [< author:Fan1,Fan2,Fan3 as:"Audience"]
     @char Fan4 tint:#666666
 ; The camera zooms into the background seats where clones of Clara appear, one-by-one. They are low-quality prefabs.
 @async
-    @char FanHighlight pos:-40,65 look:Right scale:.6 time:1
+    @char FanHighlight pos:-40,65,30 look:Right scale:.6 time:1
     @char Clara.Eyes_LookLeft pos:-20,28,30 scale:.6 time:1
     @wait .4
 @char Clara.Eyes_LookLeft

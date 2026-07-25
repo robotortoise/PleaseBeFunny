@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 244170716203880337}
   - component: {fileID: 5585542006419513871}
   m_Layer: 0
-  m_Name: FUCKYOUBALTIMORE
+  m_Name: Fan1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -126,7 +126,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7221723199191203396}
   m_Layer: 0
-  m_Name: FuckBaltimore
+  m_Name: Fan1SpriteTopLayer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -160,7 +160,7 @@ GameObject:
   - component: {fileID: 8167093241586122290}
   - component: {fileID: 628861163880187424}
   m_Layer: 0
-  m_Name: DyingFanPrefab
+  m_Name: Fan1Prefab
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
