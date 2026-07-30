@@ -8,7 +8,7 @@ To build Please Be Funny, you'll need:
 - Unity 6000.3 (We used version 6000.3.20f1, but newer builds should work)
 - Naninovel 1.22
 - Text Animator for Unity By Febucci (again, we used 3.14.0 but newer should work)
-The latter two plugins are paid, but I highly HIGHLY reccomend them. I love supporting independent developers, so you should, too!
+The latter two plugins are paid, but I highly HIGHLY recommend them. I love supporting independent developers, so you should, too!
 
 You may be able to build this without Text Animator if you remove the text animator element from the text printers (stored under UI/Printers).
 
