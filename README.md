@@ -11,7 +11,7 @@ You may be able to build this without Text Animator if you remove the text anima
 
 I'm releasing this for free with the consent of Toast (who drew the wonderful clown girl and logo) so there are more public Naninovel example projects out there. This project features some pretty interesting scripting, I think, so I hope people can learn from it! And obviously, as an open source project, the code is free to use. As an open-source project, the clown girl is also free to use, but if you can credit [Toast somewhere](https://shibalist.itch.io/) that would be awesome.
 
-[Please Be Funny can be played here.](https://sapphicore.itch.io/please-be-funny)
+[Please Be Funny can be played here.](https://sapphicore.itch.io/please-be-funny) The [assets used to develop the project can be found here.](https://archive.org/details/please-be-funny)
 
 
 ❤️ Jordan from Sapphicore
