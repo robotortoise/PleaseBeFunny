@@ -1,5 +1,5 @@
 # ClownGirlO2A2_2026
-Jordan and Toast's 2026 Clown game, produced for the One Of Any Asset Jam 2026. The game has 978 words (according to Naninovel's word counter), but it's likely a bit less words than that due to the presence of animated text tags. 
+Jordan and [Toast's](https://shibalist.itch.io/) 2026 Clown game, produced for the One Of Any Asset Jam 2026. The game has 978 words (according to Naninovel's word counter), but it's likely a bit less words than that due to the presence of animated text tags. 
 
 To build Please Be Funny, you'll need:
 - Unity 6000.3 (We used version 6000.3.20f1, but newer builds should work)
@@ -10,6 +10,8 @@ The latter two plugins are paid, but I highly HIGHLY reccomend them. I love supp
 You may be able to build this without Text Animator if you remove the text animator element from the text printers (stored under UI/Printers).
 
 I'm releasing this for free with the consent of Toast (who drew the wonderful clown girl and logo) so there are more public Naninovel example projects out there. This project features some pretty interesting scripting, I think, so I hope people can learn from it! And obviously, as an open source project, the code is free to use. The clown girl is also free to use, but if you can credit Toast somewhere, (https://shibalist.itch.io/) that would be awesome.
+
+[Please Be Funny can be played here.](https://sapphicore.itch.io/please-be-funny)
 
 
 ❤️ Jordan from Sapphicore
