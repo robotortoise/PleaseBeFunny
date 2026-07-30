@@ -1,4 +1,4 @@
-# ClownGirlO2A2_2026
+# Please Be Funny
 Jordan and [Toast's](https://shibalist.itch.io/) 2026 Clown game, produced for the One Of Any Asset Jam 2026. The game has 978 words (according to Naninovel's word counter), but it's likely a bit less words than that due to the presence of animated text tags. 
 
 To build Please Be Funny, you'll need:
