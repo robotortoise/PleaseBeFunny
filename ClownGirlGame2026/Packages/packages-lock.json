@@ -14,7 +14,7 @@
         "com.unity.ugui": "2.0.0",
         "com.unity.nuget.newtonsoft-json": "3.2.2"
       },
-      "hash": "f993fc46a55d94d52fbfcd15af7e0c0dc319970e"
+      "hash": "7c9694f82ee69a60fb7449a177cad198ba405ce0"
     },
     "com.febucci.text-animator-unity": {
       "version": "file:com.febucci.text-animator-unity",
