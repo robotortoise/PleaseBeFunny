@@ -1,9 +1,8 @@
 # ClownGirlO2A2_2026
-Jordan and Toast's 2026 Clown game, produced for the One Of Any Asset Jam 2026. The game has 978 words (according to Naninovel's word counter), but it's likely a bit less than that due to the presence of animated text tags. 
+Jordan and Toast's 2026 Clown game, produced for the One Of Any Asset Jam 2026. The game has 978 words (according to Naninovel's word counter), but it's likely a bit less words than that due to the presence of animated text tags. 
 
 To build Please Be Funny, you'll need:
-
-- Unity 6000.3 (We used version 6000.3.20f1, but newer should work)
+- Unity 6000.3 (We used version 6000.3.20f1, but newer builds should work)
 - Naninovel 1.22
 - Text Animator for Unity By Febucci (again, we used 3.14.0 but newer should work)
 The latter two plugins are paid, but I highly HIGHLY reccomend them. I love supporting independent developers, so you should, too!
