@@ -13,7 +13,7 @@
             "{\"QualityLevel\":5}",
             "{\"SkipMode\":1}",
             "{\"BaseRevealSpeed\":0.800000011920929,\"BaseAutoDelay\":0.30000001192092898}",
-            "{\"MasterVolume\":6.309576150442808e-8,\"BgmVolume\":1.0,\"SfxVolume\":1.0,\"VoiceVolume\":1.0,\"VoiceLocale\":\"\",\"AuthorVolume\":[]}",
+            "{\"MasterVolume\":1.0,\"BgmVolume\":1.0,\"SfxVolume\":1.0,\"VoiceVolume\":1.0,\"VoiceLocale\":\"\",\"AuthorVolume\":[]}",
             "{\"FontName\":\"\",\"FontSize\":-1}"
         ]
     }

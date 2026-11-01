@@ -1,6 +1,7 @@
 ; Start the Title
 @back id:TitleBG
 ; Show the title menu.
+@bgm EntryOfTheGladiators_loop intro:EntryOfTheGladiators_intro
 @showUI TitleUI
 @stop
 
@@ -9,6 +10,7 @@
 @hide TitleBG
 @hideUI TitleUI
 @wait .3
+@stopBgm
 @stopSfx
 @stop
 
@@ -16,6 +18,7 @@
 # OnLoad
 @hide TitleBG
 @hideUI TitleUI
+@stopBgm
 @wait 1.0
 @stopSfx
 @stop
@@ -24,6 +27,7 @@
 # OnExit
 @hide TitleBG
 @hideUI TitleUI
+@stopBgm
 @wait 1.0
 @stopSfx
 @stop

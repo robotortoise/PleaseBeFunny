@@ -83,6 +83,7 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels:
     - Scripts/GameScript
+    - Scripts/Title
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3ad245a7940a3c04d88fad60311df018
     m_Address: Naninovel/SFX/Audience
@@ -115,6 +116,11 @@ MonoBehaviour:
   - m_GUID: 53aad00e5cf184e458adb001c550518a
     m_Address: Naninovel/UI/LoadingUI
     m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57c73c9ddc752114dac6456b516527d0
+    m_Address: Naninovel/Characters/ClownCrowd
+    m_ReadOnly: 1
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 61d0cfb60e617cd4298e10b046214d9e
@@ -224,6 +230,7 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels:
     - Scripts/GameScript
+    - Scripts/Title
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c4bf810b9b6cc9f44a58fd670678ded4
     m_Address: Naninovel/Spawn/SunShafts
