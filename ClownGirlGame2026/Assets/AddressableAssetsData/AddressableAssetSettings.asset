@@ -129,7 +129,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 416d7f940173b7048be0f637dd34e4bf, type: 2}
   - {fileID: 11400000, guid: 7432d35618f306a47b7a37dacba88848, type: 2}
   m_ActiveProfileId: c82a4e9478c74b2469c0fb58a5c77e82
-  m_ContentDirectoryCatalogNameMigrated: 0
-  m_CatalogFormatMigrated: 0
-  m_ContentDirectoryArchiveModeMigrated: 0
-  m_CrcCachedBundleFlagMigrated: 0
+  m_ContentDirectoryCatalogNameMigrated: 1
+  m_CatalogFormatMigrated: 1
+  m_ContentDirectoryArchiveModeMigrated: 1
+  m_CrcCachedBundleFlagMigrated: 1
