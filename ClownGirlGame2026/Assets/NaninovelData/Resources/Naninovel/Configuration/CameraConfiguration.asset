@@ -14,18 +14,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Elringus.Naninovel.Runtime::Naninovel.CameraConfiguration
   ReferenceResolution: {x: 3840, y: 2160}
   ReferencePPU: 100
-  AspectRatios: []
+  AspectRatios:
+  - {x: 16, y: 9}
   MatchScreenWidth: 0
   InitialPosition: {x: 0, y: 0, z: -10}
   StackCamera: 1
   StackCameraTag: 
   ClearColor: {r: 0, g: 0, b: 0, a: 1}
-  CustomCameraPrefab: {fileID: 0}
+  MainCamera: {fileID: 0}
+  MainRenderer: -1
   UseUICamera: 1
-  CustomUICameraPrefab: {fileID: 0}
+  UICamera: {fileID: 0}
+  UIRenderer: -1
+  Volumes: []
   DefaultDuration: 0.35
   DefaultEasing: 0
   DisableRendering: 0
+  ResampleQualityLevel: 2
   CaptureThumbnails: 1
   ThumbnailResolution: {x: 240, y: 140}
   HideUIInThumbnails: 0
